@@ -1,4 +1,5 @@
 import type { Question, SubjectId, SubjectStats } from '@/types'
+import { getPreguntasAsignatura } from '@/lib/supabase'
 
 interface AdaptiveConfig {
   totalQuestions: number
@@ -105,8 +106,19 @@ export function shuffleArray<T>(arr: T[]): T[] {
   return result
 }
 
-// Carga preguntas desde los JSON locales
+// Carga preguntas: primero desde Supabase (pool acumulativo), fallback a JSON local
 export async function loadQuestions(asignatura: SubjectId): Promise<Question[]> {
+  // 1️⃣ Intentar cargar desde Supabase (banco de preguntas acumulativo)
+  try {
+    const remote = await getPreguntasAsignatura(asignatura)
+    if (remote && remote.length >= 5) {
+      return remote
+    }
+  } catch {
+    // Si falla, continuar con JSON local
+  }
+
+  // 2️⃣ Fallback: JSON local (siempre disponible sin internet)
   const modules: Record<SubjectId, () => Promise<{ default: Question[] }>> = {
     matematica_m1: () => import('@/data/questions/matematica_m1.json') as never,
     matematica_m2: () => import('@/data/questions/matematica_m2.json') as never,

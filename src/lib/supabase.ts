@@ -1,9 +1,33 @@
 import { createClient } from '@supabase/supabase-js'
+import type { Question } from '@/types'
 
 const supabaseUrl = import.meta.env.VITE_SUPABASE_URL ?? ''
 const supabaseKey = import.meta.env.VITE_SUPABASE_ANON_KEY ?? ''
 
 export const supabase = createClient(supabaseUrl, supabaseKey)
+
+// ─── Preguntas ───────────────────────────────────────────────────────────────
+
+// Obtener todas las preguntas activas de una asignatura
+export async function getPreguntasAsignatura(asignatura: string): Promise<Question[] | null> {
+  if (!supabaseUrl || !supabaseKey) return null
+  try {
+    const { data, error } = await supabase
+      .from('preguntas')
+      .select('*')
+      .eq('asignatura', asignatura)
+      .eq('activa', true)
+    if (error || !data || data.length === 0) return null
+    return data.map(q => ({
+      ...q,
+      alternativas: Array.isArray(q.alternativas) ? q.alternativas : JSON.parse(q.alternativas),
+    })) as Question[]
+  } catch {
+    return null
+  }
+}
+
+// ─── Scores ───────────────────────────────────────────────────────────────────
 
 export interface ScoreRecord {
   id?: number
