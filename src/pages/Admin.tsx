@@ -13,36 +13,45 @@ const SUBJECT_NAMES: Record<string, string> = {
   historia: 'Historia',
 }
 
-// Sin contraseña de respaldo en el código: si VITE_ADMIN_PASSWORD no está definida, el panel queda cerrado.
-// Ojo: toda variable VITE_ termina dentro del JavaScript público; esto solo evita accesos casuales.
-// La protección real de los datos debe hacerse con políticas RLS en Supabase.
-const ADMIN_PASSWORD: string = import.meta.env.VITE_ADMIN_PASSWORD ?? ''
+// La contraseña del panel se guarda cifrada en Supabase y se verifica allá
+// (ver supabase/proteger-datos-estudiantes.sql). No hay contraseña en el código.
+const MENSAJES_ERROR = {
+  clave: 'Contraseña incorrecta',
+  sin_configurar: 'El panel aún no está configurado en Supabase',
+  error: 'No se pudo conectar. Intenta de nuevo.',
+} as const
 
 export default function Admin() {
   const [autenticado, setAutenticado] = useState(false)
   const [inputPwd, setInputPwd] = useState('')
-  const [errorPwd, setErrorPwd] = useState(false)
+  const [errorPwd, setErrorPwd] = useState<keyof typeof MENSAJES_ERROR | null>(null)
   const [scores, setScores] = useState<ScoreRecord[]>([])
   const [loading, setLoading] = useState(false)
   const [busqueda, setBusqueda] = useState('')
   const [filtroAsignatura, setFiltroAsignatura] = useState('todas')
   const [ordenarPor, setOrdenarPor] = useState<'fecha' | 'puntaje' | 'nombre'>('fecha')
 
-  const handleLogin = () => {
-    if (ADMIN_PASSWORD && inputPwd === ADMIN_PASSWORD) {
-      setAutenticado(true)
-      cargarDatos()
-    } else {
-      setErrorPwd(true)
-      setTimeout(() => setErrorPwd(false), 1500)
+  const [clave, setClave] = useState('')
+
+  const cargarDatos = async (claveUsada = clave) => {
+    setLoading(true)
+    const res = await getAllScores(claveUsada)
+    setLoading(false)
+    if (res.ok) {
+      setScores(res.scores)
+      return true
     }
+    setErrorPwd(res.motivo)
+    setTimeout(() => setErrorPwd(null), 2500)
+    return false
   }
 
-  const cargarDatos = async () => {
-    setLoading(true)
-    const data = await getAllScores()
-    setScores(data)
-    setLoading(false)
+  const handleLogin = async () => {
+    if (!inputPwd || loading) return
+    if (await cargarDatos(inputPwd)) {
+      setClave(inputPwd)
+      setAutenticado(true)
+    }
   }
 
   // Filtrar y ordenar
@@ -122,8 +131,8 @@ export default function Admin() {
                 : 'border-gray-200 dark:border-gray-700 focus:border-primary-400'
             )}
           />
-          {errorPwd && <p className="text-xs text-red-400 mb-3">{ADMIN_PASSWORD ? 'Contraseña incorrecta' : 'El panel no está configurado (falta VITE_ADMIN_PASSWORD)'}</p>}
-          <button onClick={handleLogin} className="btn-primary w-full flex items-center justify-center gap-2">
+          {errorPwd && <p className="text-xs text-red-400 mb-3">{MENSAJES_ERROR[errorPwd]}</p>}
+          <button onClick={handleLogin} disabled={loading} className="btn-primary w-full flex items-center justify-center gap-2">
             <Lock size={16} /> Ingresar
           </button>
         </motion.div>
@@ -143,7 +152,7 @@ export default function Admin() {
             <p className="text-xs text-gray-400 mt-0.5">Reporte completo de estudiantes</p>
           </div>
           <div className="flex gap-2">
-            <button onClick={cargarDatos} className="btn-ghost flex items-center gap-1 text-xs">
+            <button onClick={() => cargarDatos()} className="btn-ghost flex items-center gap-1 text-xs">
               <RefreshCw size={13} /> Actualizar
             </button>
             <button onClick={exportarCSV} className="btn-secondary flex items-center gap-1 text-xs">

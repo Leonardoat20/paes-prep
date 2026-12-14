@@ -55,33 +55,49 @@ export async function submitScore(score: ScoreRecord): Promise<boolean> {
   }
 }
 
+const COLUMNAS_RANKING = 'nombre, colegio, asignatura, puntaje_paes, nota, correctas, total, porcentaje, fecha'
+
+// La tabla `scores` no se puede leer con la clave pública: el ranking sale de la
+// vista `ranking_publico` (top 50 por asignatura, solo columnas visibles).
+// Ver supabase/proteger-datos-estudiantes.sql
+async function consultarRanking(origen: 'ranking_publico' | 'scores', asignatura?: string) {
+  let query = supabase.from(origen).select(COLUMNAS_RANKING)
+  if (asignatura && asignatura !== 'todas') query = query.eq('asignatura', asignatura)
+  return query.order('puntaje_paes', { ascending: false }).limit(50)
+}
+
 // Obtener ranking público (top 50), por asignatura si se indica
 export async function getRanking(asignatura?: string): Promise<ScoreRecord[]> {
   if (!supabaseUrl || !supabaseKey) return []
   try {
-    let query = supabase
-      .from('scores')
-      .select('nombre, colegio, asignatura, puntaje_paes, nota, correctas, total, porcentaje, fecha')
-    if (asignatura && asignatura !== 'todas') query = query.eq('asignatura', asignatura)
-    const { data, error } = await query
-      .order('puntaje_paes', { ascending: false })
-      .limit(50)
-    return error ? [] : (data ?? [])
+    const { data, error } = await consultarRanking('ranking_publico', asignatura)
+    if (!error) return (data ?? []) as ScoreRecord[]
+    // Mientras no se haya aplicado el SQL de protección, la vista no existe todavía
+    const respaldo = await consultarRanking('scores', asignatura)
+    return respaldo.error ? [] : ((respaldo.data ?? []) as ScoreRecord[])
   } catch {
     return []
   }
 }
 
-// Obtener todos los puntajes para el admin
-export async function getAllScores(): Promise<ScoreRecord[]> {
-  if (!supabaseUrl || !supabaseKey) return []
+export type ResultadoAdmin =
+  | { ok: true; scores: ScoreRecord[] }
+  | { ok: false; motivo: 'clave' | 'sin_configurar' | 'error' }
+
+// Obtener todos los puntajes para el admin. La contraseña se verifica en Supabase
+// (función `puntajes_admin`), así no queda escrita en el JavaScript público.
+export async function getAllScores(clave: string): Promise<ResultadoAdmin> {
+  if (!supabaseUrl || !supabaseKey) return { ok: false, motivo: 'sin_configurar' }
   try {
-    const { data, error } = await supabase
-      .from('scores')
-      .select('*')
-      .order('created_at', { ascending: false })
-    return error ? [] : (data ?? [])
+    const { data, error } = await supabase.rpc('puntajes_admin', { p_clave: clave })
+    if (error) {
+      if (error.code === '28P01') return { ok: false, motivo: 'clave' }
+      // PGRST202: la función aún no existe (falta aplicar el SQL de protección)
+      if (error.code === 'PGRST202' || error.code === '42883') return { ok: false, motivo: 'sin_configurar' }
+      return { ok: false, motivo: 'error' }
+    }
+    return { ok: true, scores: (data ?? []) as ScoreRecord[] }
   } catch {
-    return []
+    return { ok: false, motivo: 'error' }
   }
 }
