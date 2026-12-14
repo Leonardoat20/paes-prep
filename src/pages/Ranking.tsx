@@ -24,18 +24,17 @@ export default function Ranking() {
   const [loading, setLoading] = useState(true)
   const [filtroAsignatura, setFiltroAsignatura] = useState('todas')
 
-  const cargarRanking = async () => {
+  const cargarRanking = async (asignatura = filtroAsignatura) => {
     setLoading(true)
-    const data = await getRanking()
+    const data = await getRanking(asignatura)
     setScores(data)
     setLoading(false)
   }
 
-  useEffect(() => { cargarRanking() }, [])
+  // El filtro se aplica en Supabase: así cada asignatura muestra su propio top 50
+  useEffect(() => { cargarRanking(filtroAsignatura) }, [filtroAsignatura])
 
-  const scoresFiltrados = filtroAsignatura === 'todas'
-    ? scores
-    : scores.filter(s => s.asignatura === filtroAsignatura)
+  const scoresFiltrados = scores
 
   return (
     <main className="page-container max-w-2xl mx-auto">
@@ -80,7 +79,7 @@ export default function Ranking() {
 
         {/* Botón actualizar */}
         <div className="flex justify-end mb-3">
-          <button onClick={cargarRanking} className="btn-ghost flex items-center gap-1 text-xs">
+          <button onClick={() => cargarRanking()} className="btn-ghost flex items-center gap-1 text-xs">
             <RefreshCw size={13} /> Actualizar
           </button>
         </div>

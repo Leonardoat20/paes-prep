@@ -4,7 +4,8 @@ import type { Question } from '@/types'
 const supabaseUrl = import.meta.env.VITE_SUPABASE_URL ?? ''
 const supabaseKey = import.meta.env.VITE_SUPABASE_ANON_KEY ?? ''
 
-export const supabase = createClient(supabaseUrl, supabaseKey)
+// createClient lanza error si la URL está vacía; sin variables la app usa el banco local
+export const supabase = createClient(supabaseUrl || 'http://localhost', supabaseKey || 'sin-clave')
 
 // ─── Preguntas ───────────────────────────────────────────────────────────────
 
@@ -54,13 +55,15 @@ export async function submitScore(score: ScoreRecord): Promise<boolean> {
   }
 }
 
-// Obtener ranking público (top 50)
-export async function getRanking(): Promise<ScoreRecord[]> {
+// Obtener ranking público (top 50), por asignatura si se indica
+export async function getRanking(asignatura?: string): Promise<ScoreRecord[]> {
   if (!supabaseUrl || !supabaseKey) return []
   try {
-    const { data, error } = await supabase
+    let query = supabase
       .from('scores')
       .select('nombre, colegio, asignatura, puntaje_paes, nota, correctas, total, porcentaje, fecha')
+    if (asignatura && asignatura !== 'todas') query = query.eq('asignatura', asignatura)
+    const { data, error } = await query
       .order('puntaje_paes', { ascending: false })
       .limit(50)
     return error ? [] : (data ?? [])

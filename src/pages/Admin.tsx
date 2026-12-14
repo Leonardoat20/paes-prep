@@ -13,7 +13,10 @@ const SUBJECT_NAMES: Record<string, string> = {
   historia: 'Historia',
 }
 
-const ADMIN_PASSWORD = import.meta.env.VITE_ADMIN_PASSWORD ?? 'ProfeLeo2024'
+// Sin contraseña de respaldo en el código: si VITE_ADMIN_PASSWORD no está definida, el panel queda cerrado.
+// Ojo: toda variable VITE_ termina dentro del JavaScript público; esto solo evita accesos casuales.
+// La protección real de los datos debe hacerse con políticas RLS en Supabase.
+const ADMIN_PASSWORD: string = import.meta.env.VITE_ADMIN_PASSWORD ?? ''
 
 export default function Admin() {
   const [autenticado, setAutenticado] = useState(false)
@@ -26,7 +29,7 @@ export default function Admin() {
   const [ordenarPor, setOrdenarPor] = useState<'fecha' | 'puntaje' | 'nombre'>('fecha')
 
   const handleLogin = () => {
-    if (inputPwd === ADMIN_PASSWORD) {
+    if (ADMIN_PASSWORD && inputPwd === ADMIN_PASSWORD) {
       setAutenticado(true)
       cargarDatos()
     } else {
@@ -53,7 +56,8 @@ export default function Admin() {
     .sort((a, b) => {
       if (ordenarPor === 'puntaje') return b.puntaje_paes - a.puntaje_paes
       if (ordenarPor === 'nombre') return a.nombre.localeCompare(b.nombre)
-      return new Date(b.fecha).getTime() - new Date(a.fecha).getTime()
+      // `fecha` se guarda como texto es-CL (dd-mm-aaaa); se ordena por created_at de Supabase
+      return new Date(b.created_at ?? 0).getTime() - new Date(a.created_at ?? 0).getTime()
     })
 
   // Estadísticas generales
@@ -106,6 +110,7 @@ export default function Admin() {
 
           <input
             type="password"
+            aria-label="Contraseña de administrador"
             placeholder="Contraseña"
             value={inputPwd}
             onChange={e => setInputPwd(e.target.value)}
@@ -117,7 +122,7 @@ export default function Admin() {
                 : 'border-gray-200 dark:border-gray-700 focus:border-primary-400'
             )}
           />
-          {errorPwd && <p className="text-xs text-red-400 mb-3">Contraseña incorrecta</p>}
+          {errorPwd && <p className="text-xs text-red-400 mb-3">{ADMIN_PASSWORD ? 'Contraseña incorrecta' : 'El panel no está configurado (falta VITE_ADMIN_PASSWORD)'}</p>}
           <button onClick={handleLogin} className="btn-primary w-full flex items-center justify-center gap-2">
             <Lock size={16} /> Ingresar
           </button>

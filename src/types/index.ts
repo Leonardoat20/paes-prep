@@ -62,7 +62,7 @@ export interface QuizResult {
   asignatura: SubjectId
   nombreAsignatura: string
   fecha: string
-  puntajePaes: number          // 150–1000
+  puntajePaes: number          // 100–1000
   porcentajeLogro: number      // 0–100
   correctas: number
   incorrectas: number

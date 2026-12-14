@@ -1,11 +1,11 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { motion } from 'framer-motion'
 import { useNavigate } from 'react-router-dom'
 import { Zap, Clock, BookOpen, ChevronRight } from 'lucide-react'
 import { useAppStore, SUBJECTS_CONFIG } from '@/context/AppStore'
 import { useQuizStore } from '@/context/QuizStore'
 import { loadQuestions, selectAdaptiveQuestions } from '@/utils/adaptive'
-import type { SubjectId } from '@/types'
+import type { Question, SubjectId } from '@/types'
 import clsx from 'clsx'
 
 type Modo = 'completo' | 'rapido' | 'tematico'
@@ -13,7 +13,7 @@ type Modo = 'completo' | 'rapido' | 'tematico'
 const modos: { id: Modo; label: string; icon: React.ReactNode; desc: string }[] = [
   { id: 'completo', label: 'Ensayo Completo',  icon: <BookOpen size={18} />,  desc: 'Simula el examen real PAES con cronómetro' },
   { id: 'rapido',   label: 'Práctica Rápida',  icon: <Zap size={18} />,       desc: '10 preguntas aleatorias sin límite de tiempo' },
-  { id: 'tematico', label: 'Por Tema',          icon: <Clock size={18} />,      desc: 'Elige un tema específico para practicar' },
+  { id: 'tematico', label: 'Por Tema',          icon: <Clock size={18} />,      desc: 'Hasta 15 preguntas de un tema, sin límite de tiempo' },
 ]
 
 export default function Subjects() {
@@ -23,17 +23,37 @@ export default function Subjects() {
   const [selected, setSelected] = useState<SubjectId | null>(null)
   const [modo, setModo] = useState<Modo>('completo')
   const [loading, setLoading] = useState(false)
+  const [banco, setBanco] = useState<Question[]>([])
+  const [tema, setTema] = useState<string | null>(null)
+
+  // Cargar el banco al elegir asignatura, para ofrecer los temas que realmente tienen preguntas
+  useEffect(() => {
+    setTema(null)
+    setBanco([])
+    if (!selected) return
+    let activo = true
+    loadQuestions(selected).then(qs => { if (activo) setBanco(qs) }).catch(() => {})
+    return () => { activo = false }
+  }, [selected])
+
+  const temasDisponibles = [...new Set(banco.map(q => q.tema))]
 
   const handleStart = async () => {
     if (!selected) return
     setLoading(true)
     try {
       const cfg = SUBJECTS_CONFIG[selected]
-      const allQ = await loadQuestions(selected)
-      const n = modo === 'rapido' ? 10 : Math.min(cfg.preguntasEnsayo, allQ.length)
+      const banco_ = banco.length > 0 ? banco : await loadQuestions(selected)
+      const allQ = modo === 'tematico' && tema ? banco_.filter(q => q.tema === tema) : banco_
+      const n = modo === 'rapido'
+        ? Math.min(10, allQ.length)
+        : modo === 'tematico'
+        ? Math.min(15, allQ.length)
+        : Math.min(cfg.preguntasEnsayo, allQ.length)
       const subjectStats = stats.porAsignatura[selected]
       const questions = selectAdaptiveQuestions(allQ, { totalQuestions: n, subjectStats })
-      startSession(selected, cfg.nombre, questions, modo)
+      const nombre = modo === 'tematico' && tema ? `${cfg.nombre} · ${tema}` : cfg.nombre
+      startSession(selected, nombre, questions, modo)
       navigate(`/quiz/${selected}`)
     } finally {
       setLoading(false)
@@ -124,10 +144,42 @@ export default function Subjects() {
               ))}
             </div>
 
+            {/* Selector de tema */}
+            {modo === 'tematico' && (
+              <div className="mt-4">
+                <p className="text-sm font-semibold mb-2">Elige un tema</p>
+                {temasDisponibles.length === 0 ? (
+                  <p className="text-xs text-gray-400">Cargando temas…</p>
+                ) : (
+                  <div className="flex flex-wrap gap-2" role="radiogroup" aria-label="Tema">
+                    {temasDisponibles.map(t => (
+                      <button
+                        key={t}
+                        role="radio"
+                        aria-checked={tema === t}
+                        onClick={() => setTema(t)}
+                        className={clsx(
+                          'px-3 py-1.5 rounded-xl text-xs font-semibold transition-all',
+                          tema === t ? 'bg-primary-500 text-white' : 'bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-300'
+                        )}
+                      >
+                        {t} ({banco.filter(q => q.tema === t).length})
+                      </button>
+                    ))}
+                  </div>
+                )}
+              </div>
+            )}
+
             {/* Info de la asignatura */}
             <div className="mt-4 p-3 rounded-xl bg-gray-50 dark:bg-[#151528] text-sm text-gray-600 dark:text-gray-400 flex gap-4">
-              <span>⏱ {SUBJECTS_CONFIG[selected].tiempoEnsayo} min</span>
-              <span>📝 {modo === 'rapido' ? 10 : SUBJECTS_CONFIG[selected].preguntasEnsayo} preguntas</span>
+              <span>⏱ {modo === 'completo' ? `${SUBJECTS_CONFIG[selected].tiempoEnsayo} min` : 'Sin límite'}</span>
+              <span>📝 {
+                modo === 'rapido' ? 10
+                : modo === 'tematico' ? (tema ? Math.min(15, banco.filter(q => q.tema === tema).length) : '—')
+                : banco.length > 0 ? Math.min(SUBJECTS_CONFIG[selected].preguntasEnsayo, banco.length)
+                : SUBJECTS_CONFIG[selected].preguntasEnsayo
+              } preguntas</span>
             </div>
           </motion.div>
         )}
@@ -135,7 +187,7 @@ export default function Subjects() {
         {/* Botón iniciar */}
         <button
           onClick={handleStart}
-          disabled={!selected || loading}
+          disabled={!selected || loading || (modo === 'tematico' && !tema)}
           className="btn-primary w-full flex items-center justify-center gap-2 text-base"
         >
           {loading ? (
