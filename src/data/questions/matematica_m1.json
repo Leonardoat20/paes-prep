@@ -948,5 +948,1582 @@
     ],
     "respuesta_correcta": "18,84",
     "explicacion": "C = 2πr = 2×3,14×3 = 18,84."
+  },
+  {
+    "id": 151,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Fracciones",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuánto es 3/4 + 1/8?",
+    "alternativas": [
+      "4/12",
+      "7/8",
+      "4/8",
+      "1/2"
+    ],
+    "respuesta_correcta": "7/8",
+    "explicacion": "3/4 = 6/8. Entonces 6/8 + 1/8 = 7/8."
+  },
+  {
+    "id": 152,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Potencias",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuánto es 2³ × 2²?",
+    "alternativas": [
+      "4⁵",
+      "2⁶",
+      "2⁵",
+      "4⁶"
+    ],
+    "respuesta_correcta": "2⁵",
+    "explicacion": "Al multiplicar potencias de igual base se suman los exponentes: 2³ × 2² = 2⁵ = 32."
+  },
+  {
+    "id": 153,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Racionales",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál de los siguientes números es irracional?",
+    "alternativas": [
+      "√4",
+      "√9",
+      "√2",
+      "0,5"
+    ],
+    "respuesta_correcta": "√2",
+    "explicacion": "√2 es irracional porque no puede expresarse como fracción exacta."
+  },
+  {
+    "id": 154,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Porcentajes",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "Un producto cuesta $8.000 y tiene 25% de descuento. ¿Cuánto se paga?",
+    "alternativas": [
+      "$2.000",
+      "$6.000",
+      "$5.000",
+      "$7.500"
+    ],
+    "respuesta_correcta": "$6.000",
+    "explicacion": "Descuento = 25% × 8.000 = 2.000. Precio final = 8.000 − 2.000 = $6.000."
+  },
+  {
+    "id": 155,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Proporcionalidad",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "Si 5 trabajadores hacen una obra en 12 días, ¿cuántos días tardarán 10 trabajadores?",
+    "alternativas": [
+      "24 días",
+      "6 días",
+      "8 días",
+      "60 días"
+    ],
+    "respuesta_correcta": "6 días",
+    "explicacion": "Proporción inversa: 5×12 = 10×x → x = 6 días."
+  },
+  {
+    "id": 156,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Números enteros",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuánto es (−3) × (−4) + (−2)?",
+    "alternativas": [
+      "14",
+      "10",
+      "−14",
+      "−10"
+    ],
+    "respuesta_correcta": "10",
+    "explicacion": "(−3)×(−4) = 12. Luego 12 + (−2) = 10."
+  },
+  {
+    "id": 157,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Raíces",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuánto es ³√64?",
+    "alternativas": [
+      "4",
+      "8",
+      "16",
+      "32"
+    ],
+    "respuesta_correcta": "4",
+    "explicacion": "4³ = 64, entonces ³√64 = 4."
+  },
+  {
+    "id": 158,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Orden de operaciones",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuánto es 2 + 3 × 4 − 1?",
+    "alternativas": [
+      "19",
+      "13",
+      "15",
+      "11"
+    ],
+    "respuesta_correcta": "13",
+    "explicacion": "Primero multiplicación: 3×4=12. Luego: 2+12−1 = 13."
+  },
+  {
+    "id": 159,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "MCM y MCD",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál es el mínimo común múltiplo de 4 y 6?",
+    "alternativas": [
+      "2",
+      "12",
+      "24",
+      "4"
+    ],
+    "respuesta_correcta": "12",
+    "explicacion": "MCM(4,6) = 12."
+  },
+  {
+    "id": 160,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Notación científica",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cómo se expresa 0,0045 en notación científica?",
+    "alternativas": [
+      "4,5 × 10²",
+      "4,5 × 10⁻²",
+      "4,5 × 10⁻³",
+      "45 × 10⁻⁴"
+    ],
+    "respuesta_correcta": "4,5 × 10⁻³",
+    "explicacion": "0,0045 = 4,5 × 10⁻³."
+  },
+  {
+    "id": 161,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Álgebra",
+    "subtema": "Ecuaciones lineales",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "Resuelve: 2x + 5 = 13",
+    "alternativas": [
+      "x = 4",
+      "x = 9",
+      "x = 3",
+      "x = 6"
+    ],
+    "respuesta_correcta": "x = 4",
+    "explicacion": "2x = 8 → x = 4."
+  },
+  {
+    "id": 162,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Álgebra",
+    "subtema": "Factorización",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál es la factorización de x² − 9?",
+    "alternativas": [
+      "(x−3)²",
+      "(x+3)(x−3)",
+      "(x+9)(x−1)",
+      "(x−3)(x−3)"
+    ],
+    "respuesta_correcta": "(x+3)(x−3)",
+    "explicacion": "Diferencia de cuadrados: x²−9 = (x+3)(x−3)."
+  },
+  {
+    "id": 163,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Álgebra",
+    "subtema": "Sistema de ecuaciones",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "Sistema: x+y=10 y x−y=4. ¿Cuál es el valor de x?",
+    "alternativas": [
+      "3",
+      "7",
+      "6",
+      "8"
+    ],
+    "respuesta_correcta": "7",
+    "explicacion": "Sumando: 2x=14 → x=7."
+  },
+  {
+    "id": 164,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Álgebra",
+    "subtema": "Inecuaciones",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuál es la solución de 3x − 6 > 0?",
+    "alternativas": [
+      "x < 2",
+      "x > 2",
+      "x > −2",
+      "x ≤ 2"
+    ],
+    "respuesta_correcta": "x > 2",
+    "explicacion": "3x > 6 → x > 2."
+  },
+  {
+    "id": 165,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Álgebra",
+    "subtema": "Polinomios",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál es el resultado de (x+2)(x+3)?",
+    "alternativas": [
+      "x²+5x+5",
+      "x²+6x+6",
+      "x²+5x+6",
+      "x²+6x+5"
+    ],
+    "respuesta_correcta": "x²+5x+6",
+    "explicacion": "(x+2)(x+3) = x²+5x+6."
+  },
+  {
+    "id": 166,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Funciones",
+    "subtema": "Función lineal",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuál es el valor de f(3) si f(x) = 2x − 1?",
+    "alternativas": [
+      "5",
+      "7",
+      "4",
+      "6"
+    ],
+    "respuesta_correcta": "5",
+    "explicacion": "f(3) = 2(3)−1 = 5."
+  },
+  {
+    "id": 167,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Funciones",
+    "subtema": "Función cuadrática",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuántas raíces reales tiene x² + 4 = 0?",
+    "alternativas": [
+      "Dos raíces reales",
+      "Una raíz real",
+      "Ninguna raíz real",
+      "Infinitas raíces"
+    ],
+    "respuesta_correcta": "Ninguna raíz real",
+    "explicacion": "x² = −4 no tiene solución real (discriminante negativo)."
+  },
+  {
+    "id": 168,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Funciones",
+    "subtema": "Dominio",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál es el dominio de f(x) = 1/(x−2)?",
+    "alternativas": [
+      "x ∈ ℝ",
+      "x ≠ 0",
+      "x ≠ 2",
+      "x > 2"
+    ],
+    "respuesta_correcta": "x ≠ 2",
+    "explicacion": "El denominador no puede ser cero: x ≠ 2."
+  },
+  {
+    "id": 169,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Funciones",
+    "subtema": "Función exponencial",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "Si f(x) = 2ˣ, ¿cuánto es f(0)?",
+    "alternativas": [
+      "0",
+      "1",
+      "2",
+      "−1"
+    ],
+    "respuesta_correcta": "1",
+    "explicacion": "f(0) = 2⁰ = 1."
+  },
+  {
+    "id": 170,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Funciones",
+    "subtema": "Composición",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "Si f(x)=x+1 y g(x)=x², ¿cuánto es f(g(3))?",
+    "alternativas": [
+      "10",
+      "7",
+      "16",
+      "4"
+    ],
+    "respuesta_correcta": "10",
+    "explicacion": "g(3)=9. f(9)=10."
+  },
+  {
+    "id": 171,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Triángulos",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuánto mide el tercer ángulo de un triángulo con ángulos de 60° y 80°?",
+    "alternativas": [
+      "20°",
+      "40°",
+      "60°",
+      "80°"
+    ],
+    "respuesta_correcta": "40°",
+    "explicacion": "180−60−80 = 40°."
+  },
+  {
+    "id": 172,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Círculo",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuál es el área de un círculo con radio 5? (π≈3,14)",
+    "alternativas": [
+      "15,7",
+      "31,4",
+      "78,5",
+      "157"
+    ],
+    "respuesta_correcta": "78,5",
+    "explicacion": "A = π×r² = 3,14×25 = 78,5."
+  },
+  {
+    "id": 173,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Pitágoras",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "En un triángulo rectángulo con catetos 6 y 8, ¿cuánto mide la hipotenusa?",
+    "alternativas": [
+      "14",
+      "12",
+      "10",
+      "7"
+    ],
+    "respuesta_correcta": "10",
+    "explicacion": "c² = 36+64 = 100 → c = 10."
+  },
+  {
+    "id": 174,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Volúmenes",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál es el volumen de un cubo de lado 3 cm?",
+    "alternativas": [
+      "9 cm³",
+      "18 cm³",
+      "27 cm³",
+      "6 cm³"
+    ],
+    "respuesta_correcta": "27 cm³",
+    "explicacion": "V = 3³ = 27 cm³."
+  },
+  {
+    "id": 175,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Perímetro",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuál es el perímetro de un rectángulo de 8 cm de largo y 3 cm de ancho?",
+    "alternativas": [
+      "11 cm",
+      "22 cm",
+      "24 cm",
+      "16 cm"
+    ],
+    "respuesta_correcta": "22 cm",
+    "explicacion": "P = 2(8+3) = 22 cm."
+  },
+  {
+    "id": 176,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Semejanza",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "Dos triángulos semejantes tienen lados en razón 1:3. ¿Cuál es la razón de sus áreas?",
+    "alternativas": [
+      "1/3",
+      "1/9",
+      "1/6",
+      "3/1"
+    ],
+    "respuesta_correcta": "1/9",
+    "explicacion": "Razón de áreas = (1/3)² = 1/9."
+  },
+  {
+    "id": 177,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Ángulos",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "Dos ángulos son suplementarios. Uno mide 70°. ¿Cuánto mide el otro?",
+    "alternativas": [
+      "20°",
+      "110°",
+      "290°",
+      "70°"
+    ],
+    "respuesta_correcta": "110°",
+    "explicacion": "Suplementarios suman 180°. 180−70 = 110°."
+  },
+  {
+    "id": 178,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Trapecio",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuál es el área de un trapecio con bases 6 y 10, y altura 4?",
+    "alternativas": [
+      "32",
+      "24",
+      "40",
+      "16"
+    ],
+    "respuesta_correcta": "32",
+    "explicacion": "A = ((6+10)/2)×4 = 32."
+  },
+  {
+    "id": 179,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Trigonometría",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "En un triángulo rectángulo, cateto opuesto=3 e hipotenusa=5. ¿Cuánto es sen(θ)?",
+    "alternativas": [
+      "3/4",
+      "4/5",
+      "3/5",
+      "5/3"
+    ],
+    "respuesta_correcta": "3/5",
+    "explicacion": "sen(θ) = opuesto/hipotenusa = 3/5."
+  },
+  {
+    "id": 180,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Transformaciones",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "Al rotar el punto (2,3) 90° antihorario respecto al origen, ¿qué coordenadas resultan?",
+    "alternativas": [
+      "(3,2)",
+      "(−3,2)",
+      "(−2,3)",
+      "(3,−2)"
+    ],
+    "respuesta_correcta": "(−3,2)",
+    "explicacion": "Rotación 90° antihoraria: (x,y)→(−y,x). (2,3)→(−3,2)."
+  },
+  {
+    "id": 182,
+    "asignatura": "matematica_m1",
+    "tema": "Probabilidades y Estadística",
+    "eje_tematico": "Probabilidades",
+    "subtema": "Probabilidad compuesta",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "Se lanza una moneda dos veces. ¿Cuál es la probabilidad de obtener dos caras?",
+    "alternativas": [
+      "1/2",
+      "1/4",
+      "1/3",
+      "3/4"
+    ],
+    "respuesta_correcta": "1/4",
+    "explicacion": "P(CC) = 1/2 × 1/2 = 1/4."
+  },
+  {
+    "id": 183,
+    "asignatura": "matematica_m1",
+    "tema": "Probabilidades y Estadística",
+    "eje_tematico": "Estadística",
+    "subtema": "Media aritmética",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál es el promedio de: 4, 7, 9, 10, 10?",
+    "alternativas": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "respuesta_correcta": "8",
+    "explicacion": "Suma=40. Promedio = 40/5 = 8."
+  },
+  {
+    "id": 184,
+    "asignatura": "matematica_m1",
+    "tema": "Probabilidades y Estadística",
+    "eje_tematico": "Estadística",
+    "subtema": "Mediana",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuál es la mediana de: 3, 7, 1, 9, 5?",
+    "alternativas": [
+      "5",
+      "7",
+      "3",
+      "6"
+    ],
+    "respuesta_correcta": "5",
+    "explicacion": "Ordenados: 1,3,5,7,9. El valor central es 5."
+  },
+  {
+    "id": 185,
+    "asignatura": "matematica_m1",
+    "tema": "Probabilidades y Estadística",
+    "eje_tematico": "Estadística",
+    "subtema": "Moda",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuál es la moda de: 2, 4, 4, 5, 6, 6, 6, 8?",
+    "alternativas": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "respuesta_correcta": "6",
+    "explicacion": "La moda es el valor más frecuente: el 6 aparece 3 veces."
+  },
+  {
+    "id": 186,
+    "asignatura": "matematica_m1",
+    "tema": "Probabilidades y Estadística",
+    "eje_tematico": "Estadística",
+    "subtema": "Desviación estándar",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Qué mide la desviación estándar?",
+    "alternativas": [
+      "El valor central",
+      "La dispersión respecto a la media",
+      "El valor más frecuente",
+      "El valor máximo menos el mínimo"
+    ],
+    "respuesta_correcta": "La dispersión respecto a la media",
+    "explicacion": "La desviación estándar mide la dispersión de los datos respecto a su media."
+  },
+  {
+    "id": 187,
+    "asignatura": "matematica_m1",
+    "tema": "Probabilidades y Estadística",
+    "eje_tematico": "Probabilidades",
+    "subtema": "Combinatoria",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿De cuántas formas se pueden ordenar 4 libros en una estantería?",
+    "alternativas": [
+      "4",
+      "8",
+      "16",
+      "24"
+    ],
+    "respuesta_correcta": "24",
+    "explicacion": "4! = 4×3×2×1 = 24."
+  },
+  {
+    "id": 188,
+    "asignatura": "matematica_m1",
+    "tema": "Probabilidades y Estadística",
+    "eje_tematico": "Probabilidades",
+    "subtema": "Combinaciones",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿De cuántas formas se pueden elegir 2 personas de un grupo de 5?",
+    "alternativas": [
+      "10",
+      "20",
+      "5",
+      "25"
+    ],
+    "respuesta_correcta": "10",
+    "explicacion": "C(5,2) = 10."
+  },
+  {
+    "id": 189,
+    "asignatura": "matematica_m1",
+    "tema": "Probabilidades y Estadística",
+    "eje_tematico": "Estadística",
+    "subtema": "Gráficos",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "Un gráfico circular muestra que el 40% son deportistas. Si hay 200 estudiantes, ¿cuántos practican deportes?",
+    "alternativas": [
+      "40",
+      "60",
+      "80",
+      "100"
+    ],
+    "respuesta_correcta": "80",
+    "explicacion": "40% de 200 = 80."
+  },
+  {
+    "id": 190,
+    "asignatura": "matematica_m1",
+    "tema": "Probabilidades y Estadística",
+    "eje_tematico": "Probabilidades",
+    "subtema": "Probabilidad de unión",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "P(A)=0,6, P(B)=0,4, P(A∩B)=0,2. ¿Cuánto es P(A∪B)?",
+    "alternativas": [
+      "0,6",
+      "0,8",
+      "1,0",
+      "0,5"
+    ],
+    "respuesta_correcta": "0,8",
+    "explicacion": "P(A∪B) = 0,6+0,4−0,2 = 0,8."
+  },
+  {
+    "id": 191,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Álgebra",
+    "subtema": "Progresión geométrica",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "En la progresión 2, 6, 18, 54... ¿cuál es la razón?",
+    "alternativas": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "respuesta_correcta": "3",
+    "explicacion": "Cada término se multiplica por 3."
+  },
+  {
+    "id": 192,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Álgebra",
+    "subtema": "Logaritmos",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuánto es log₁₀(1000)?",
+    "alternativas": [
+      "2",
+      "3",
+      "4",
+      "10"
+    ],
+    "respuesta_correcta": "3",
+    "explicacion": "10³ = 1000, entonces log₁₀(1000) = 3."
+  },
+  {
+    "id": 193,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Valor absoluto",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuánto es |−7| + |3|?",
+    "alternativas": [
+      "4",
+      "10",
+      "−4",
+      "−10"
+    ],
+    "respuesta_correcta": "10",
+    "explicacion": "|−7|=7 y |3|=3. Suma = 10."
+  },
+  {
+    "id": 194,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Funciones",
+    "subtema": "Función inversa",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "Si f(x) = 3x + 6, ¿cuál es f⁻¹(x)?",
+    "alternativas": [
+      "(x−6)/3",
+      "(x+6)/3",
+      "3x−6",
+      "x/3+6"
+    ],
+    "respuesta_correcta": "(x−6)/3",
+    "explicacion": "y=3x+6 → x=(y−6)/3. f⁻¹(x)=(x−6)/3."
+  },
+  {
+    "id": 195,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Rectas paralelas",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "Dos rectas paralelas cortadas por una transversal. Los ángulos alternos internos son:",
+    "alternativas": [
+      "Suplementarios",
+      "Complementarios",
+      "Iguales",
+      "Opuestos por el vértice"
+    ],
+    "respuesta_correcta": "Iguales",
+    "explicacion": "Los ángulos alternos internos son iguales cuando las rectas son paralelas."
+  },
+  {
+    "id": 196,
+    "asignatura": "matematica_m1",
+    "tema": "Probabilidades y Estadística",
+    "eje_tematico": "Estadística",
+    "subtema": "Rango",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuál es el rango de: 5, 12, 3, 18, 7?",
+    "alternativas": [
+      "5",
+      "12",
+      "15",
+      "18"
+    ],
+    "respuesta_correcta": "15",
+    "explicacion": "Rango = 18 − 3 = 15."
+  },
+  {
+    "id": 198,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Divisibilidad",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuáles son los factores primos de 60?",
+    "alternativas": [
+      "2,3,5",
+      "2,4,5",
+      "3,4,5",
+      "2,3,10"
+    ],
+    "respuesta_correcta": "2,3,5",
+    "explicacion": "60 = 2²×3×5."
+  },
+  {
+    "id": 199,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Funciones",
+    "subtema": "Valor absoluto",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuál es la solución de |2x − 4| = 6?",
+    "alternativas": [
+      "x=5 y x=−1",
+      "x=5 y x=1",
+      "x=−5 y x=1",
+      "x=−5 y x=−1"
+    ],
+    "respuesta_correcta": "x=5 y x=−1",
+    "explicacion": "2x−4=6→x=5 o 2x−4=−6→x=−1."
+  },
+  {
+    "id": 200,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Cilindro",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuál es el volumen de un cilindro con radio 3 y altura 5? (π≈3,14)",
+    "alternativas": [
+      "141,3",
+      "94,2",
+      "47,1",
+      "282,6"
+    ],
+    "respuesta_correcta": "141,3",
+    "explicacion": "V = π×r²×h = 3,14×9×5 = 141,3."
+  },
+  {
+    "id": 251,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Números complejos",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuánto es i² donde i es la unidad imaginaria?",
+    "alternativas": [
+      "1",
+      "0",
+      "−1",
+      "i"
+    ],
+    "respuesta_correcta": "−1",
+    "explicacion": "Por definición, i = √(−1), por lo tanto i² = −1."
+  },
+  {
+    "id": 252,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Álgebra",
+    "subtema": "División de polinomios",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuál es el residuo al dividir x³ − 2x + 1 por (x − 1)?",
+    "alternativas": [
+      "0",
+      "1",
+      "2",
+      "−1"
+    ],
+    "respuesta_correcta": "0",
+    "explicacion": "Teorema del residuo: f(1) = 1 − 2 + 1 = 0. El residuo es 0, por lo tanto (x−1) es factor."
+  },
+  {
+    "id": 253,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Funciones",
+    "subtema": "Función par e impar",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál de las siguientes funciones es par?",
+    "alternativas": [
+      "f(x) = x³",
+      "f(x) = x",
+      "f(x) = x²",
+      "f(x) = x³ + x"
+    ],
+    "respuesta_correcta": "f(x) = x²",
+    "explicacion": "Una función es par si f(−x) = f(x). Para x²: f(−x) = (−x)² = x² = f(x). Las demás son impares."
+  },
+  {
+    "id": 254,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Cono",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuál es el área lateral de un cono con radio 3 y generatriz 5? (π≈3,14)",
+    "alternativas": [
+      "15,7",
+      "31,4",
+      "47,1",
+      "94,2"
+    ],
+    "respuesta_correcta": "47,1",
+    "explicacion": "Área lateral = π × r × g = 3,14 × 3 × 5 = 47,1."
+  },
+  {
+    "id": 255,
+    "asignatura": "matematica_m1",
+    "tema": "Probabilidades y Estadística",
+    "eje_tematico": "Estadística",
+    "subtema": "Cuartiles",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "En el conjunto {2, 4, 6, 8, 10, 12, 14}, ¿cuál es el primer cuartil Q1?",
+    "alternativas": [
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "respuesta_correcta": "4",
+    "explicacion": "Con 7 datos ordenados, Q1 es el valor en la posición (7+1)/4 = 2. El segundo valor es 4."
+  },
+  {
+    "id": 256,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Representación decimal",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál es la fracción equivalente a 0,75?",
+    "alternativas": [
+      "1/4",
+      "2/3",
+      "3/4",
+      "4/5"
+    ],
+    "respuesta_correcta": "3/4",
+    "explicacion": "0,75 = 75/100 = 3/4."
+  },
+  {
+    "id": 257,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Álgebra",
+    "subtema": "Productos notables",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuánto es (2x + 3)²?",
+    "alternativas": [
+      "4x² + 9",
+      "4x² + 12x + 9",
+      "4x² + 6x + 9",
+      "2x² + 12x + 9"
+    ],
+    "respuesta_correcta": "4x² + 12x + 9",
+    "explicacion": "(a+b)² = a² + 2ab + b² = 4x² + 2·(2x)·3 + 9 = 4x² + 12x + 9."
+  },
+  {
+    "id": 258,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Esfera",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuál es el área superficial de una esfera con radio 3? (π≈3,14)",
+    "alternativas": [
+      "28,3",
+      "56,5",
+      "113,0",
+      "226,1"
+    ],
+    "respuesta_correcta": "113,0",
+    "explicacion": "A = 4πr² = 4 × 3,14 × 9 = 113,0."
+  },
+  {
+    "id": 259,
+    "asignatura": "matematica_m1",
+    "tema": "Probabilidades y Estadística",
+    "eje_tematico": "Probabilidades",
+    "subtema": "Probabilidad condicional",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "P(A)=0,5 y P(A∩B)=0,2. ¿Cuánto es P(B|A)?",
+    "alternativas": [
+      "0,1",
+      "0,2",
+      "0,4",
+      "0,7"
+    ],
+    "respuesta_correcta": "0,4",
+    "explicacion": "P(B|A) = P(A∩B)/P(A) = 0,2/0,5 = 0,4."
+  },
+  {
+    "id": 260,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Funciones",
+    "subtema": "Asíntota",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuál es la asíntota horizontal de f(x) = (3x² + 1)/(x² − 4)?",
+    "alternativas": [
+      "y = 0",
+      "y = 3",
+      "y = −4",
+      "No tiene"
+    ],
+    "respuesta_correcta": "y = 3",
+    "explicacion": "Cuando x→∞, los términos dominantes son 3x²/x² = 3. La asíntota horizontal es y = 3."
+  },
+  {
+    "id": 261,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Intervalos",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Qué números pertenecen al intervalo [−2, 5)?",
+    "alternativas": [
+      "−3 y 5",
+      "−2 y 4",
+      "−2 y 5",
+      "−3 y 4"
+    ],
+    "respuesta_correcta": "−2 y 4",
+    "explicacion": "El intervalo [−2, 5) incluye el −2 (corchete) y excluye el 5 (paréntesis). −2 ∈ [−2,5) y 4 ∈ [−2,5), pero 5 no y −3 no."
+  },
+  {
+    "id": 262,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Área del rombo",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál es el área de un rombo con diagonales de 8 y 6 cm?",
+    "alternativas": [
+      "14",
+      "24",
+      "28",
+      "48"
+    ],
+    "respuesta_correcta": "24",
+    "explicacion": "Área del rombo = (d₁ × d₂)/2 = (8 × 6)/2 = 24 cm²."
+  },
+  {
+    "id": 263,
+    "asignatura": "matematica_m1",
+    "tema": "Probabilidades y Estadística",
+    "eje_tematico": "Estadística",
+    "subtema": "Varianza",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "Para el conjunto {2, 4, 6}, la media es 4. ¿Cuál es la varianza (poblacional)?",
+    "alternativas": [
+      "2/3",
+      "4/3",
+      "8/3",
+      "4"
+    ],
+    "respuesta_correcta": "8/3",
+    "explicacion": "Varianza poblacional = Σ(x − media)² / n = [(2−4)² + (4−4)² + (6−4)²] / 3 = (4 + 0 + 4) / 3 = 8/3 ≈ 2,67."
+  },
+  {
+    "id": 264,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Álgebra",
+    "subtema": "Regla de tres compuesta",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "Si 4 máquinas producen 200 piezas en 5 horas, ¿cuántas piezas producen 6 máquinas en 3 horas?",
+    "alternativas": [
+      "150",
+      "180",
+      "200",
+      "240"
+    ],
+    "respuesta_correcta": "180",
+    "explicacion": "Razón: 200 piezas × (6/4) × (3/5) = 200 × 1,5 × 0,6 = 180 piezas."
+  },
+  {
+    "id": 265,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Poliedros",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "Un poliedro tiene 6 vértices y 12 aristas. ¿Cuántas caras tiene según la fórmula de Euler?",
+    "alternativas": [
+      "6",
+      "7",
+      "8",
+      "10"
+    ],
+    "respuesta_correcta": "8",
+    "explicacion": "Fórmula de Euler: V − A + C = 2 → 6 − 12 + C = 2 → C = 8."
+  },
+  {
+    "id": 266,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Razones y proporciones",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "Si la razón entre dos números es 3:5 y su suma es 80, ¿cuál es el número mayor?",
+    "alternativas": [
+      "30",
+      "40",
+      "50",
+      "60"
+    ],
+    "respuesta_correcta": "50",
+    "explicacion": "El menor es 3k y el mayor es 5k. Entonces 3k+5k=80 → k=10. El mayor es 5×10=50."
+  },
+  {
+    "id": 267,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Álgebra",
+    "subtema": "Fórmula cuadrática",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "Usando la fórmula cuadrática, ¿cuáles son las soluciones de 2x² + 5x − 3 = 0?",
+    "alternativas": [
+      "x=1/2 y x=−3",
+      "x=−1/2 y x=3",
+      "x=1 y x=−3/2",
+      "x=1/2 y x=3"
+    ],
+    "respuesta_correcta": "x=1/2 y x=−3",
+    "explicacion": "Discriminante: 25+24=49. x=(−5±7)/4. x₁=2/4=1/2 y x₂=−12/4=−3."
+  },
+  {
+    "id": 268,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Recta y pendiente",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál es la ecuación de la recta que pasa por (0,3) con pendiente 2?",
+    "alternativas": [
+      "y=2x",
+      "y=3x+2",
+      "y=2x+3",
+      "y=−2x+3"
+    ],
+    "respuesta_correcta": "y=2x+3",
+    "explicacion": "Forma pendiente-intercepto: y=mx+b. Con m=2 y b=3 (intercepto en y al pasar por (0,3)): y=2x+3."
+  },
+  {
+    "id": 269,
+    "asignatura": "matematica_m1",
+    "tema": "Probabilidades y Estadística",
+    "eje_tematico": "Estadística",
+    "subtema": "Frecuencia relativa",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "En una clase de 25 alumnos, 10 prefieren matemáticas. ¿Cuál es la frecuencia relativa de esa preferencia?",
+    "alternativas": [
+      "0,3",
+      "0,4",
+      "0,5",
+      "0,6"
+    ],
+    "respuesta_correcta": "0,4",
+    "explicacion": "Frecuencia relativa = frecuencia/total = 10/25 = 0,4."
+  },
+  {
+    "id": 270,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Números reales",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuál de los siguientes es un número racional?",
+    "alternativas": [
+      "π",
+      "√3",
+      "√5",
+      "3/7"
+    ],
+    "respuesta_correcta": "3/7",
+    "explicacion": "Un número racional puede expresarse como fracción p/q con p, q enteros y q≠0. 3/7 cumple esta condición. π, √3 y √5 son irracionales."
+  },
+  {
+    "id": 271,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Funciones",
+    "subtema": "Función cuadrática",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál es el eje de simetría de la parábola f(x) = x² − 6x + 5?",
+    "alternativas": [
+      "x=1",
+      "x=3",
+      "x=5",
+      "x=6"
+    ],
+    "respuesta_correcta": "x=3",
+    "explicacion": "El eje de simetría es x = −b/(2a) = −(−6)/(2·1) = 6/2 = 3."
+  },
+  {
+    "id": 272,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Ángulos en polígonos",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuál es la suma de los ángulos interiores de un hexágono?",
+    "alternativas": [
+      "540°",
+      "600°",
+      "720°",
+      "900°"
+    ],
+    "respuesta_correcta": "720°",
+    "explicacion": "Suma de ángulos interiores = (n−2)×180° = (6−2)×180° = 4×180° = 720°."
+  },
+  {
+    "id": 273,
+    "asignatura": "matematica_m1",
+    "tema": "Probabilidades y Estadística",
+    "eje_tematico": "Probabilidades",
+    "subtema": "Espacio muestral",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "Al lanzar dos dados, ¿cuántos resultados posibles tiene el espacio muestral?",
+    "alternativas": [
+      "12",
+      "24",
+      "36",
+      "48"
+    ],
+    "respuesta_correcta": "36",
+    "explicacion": "Cada dado tiene 6 resultados. El espacio muestral tiene 6×6 = 36 pares ordenados posibles."
+  },
+  {
+    "id": 274,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Álgebra",
+    "subtema": "Relaciones",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál es el valor de x si log₂(x) = 5?",
+    "alternativas": [
+      "10",
+      "16",
+      "32",
+      "64"
+    ],
+    "respuesta_correcta": "32",
+    "explicacion": "log₂(x) = 5 significa 2⁵ = x. Por lo tanto x = 32."
+  },
+  {
+    "id": 275,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Homotecia",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "Un triángulo tiene lados 3, 4 y 5. Si se amplía con razón de homotecia 3, ¿cuál es el perímetro del nuevo triángulo?",
+    "alternativas": [
+      "12",
+      "24",
+      "36",
+      "48"
+    ],
+    "respuesta_correcta": "36",
+    "explicacion": "Nuevo perímetro = (3+4+5) × 3 = 12 × 3 = 36."
+  },
+  {
+    "id": 276,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Operaciones con radicales",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuánto es √72 simplificado?",
+    "alternativas": [
+      "6√2",
+      "6√3",
+      "8√2",
+      "9√2"
+    ],
+    "respuesta_correcta": "6√2",
+    "explicacion": "√72 = √(36×2) = 6√2."
+  },
+  {
+    "id": 277,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Funciones",
+    "subtema": "Función lineal",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿En qué punto intercepta al eje x la recta y = 3x − 9?",
+    "alternativas": [
+      "(0,−9)",
+      "(3,0)",
+      "(−3,0)",
+      "(9,0)"
+    ],
+    "respuesta_correcta": "(3,0)",
+    "explicacion": "Para encontrar el intercepto en x, se hace y=0: 0=3x−9 → x=3. El punto es (3,0)."
+  },
+  {
+    "id": 278,
+    "asignatura": "matematica_m1",
+    "tema": "Probabilidades y Estadística",
+    "eje_tematico": "Estadística",
+    "subtema": "Diagrama de caja",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "En un diagrama de caja (boxplot), ¿qué representa la línea interior de la caja?",
+    "alternativas": [
+      "La media aritmética",
+      "La moda",
+      "La mediana (Q2)",
+      "El valor máximo"
+    ],
+    "respuesta_correcta": "La mediana (Q2)",
+    "explicacion": "En un boxplot, la caja va de Q1 a Q3. La línea interior de la caja representa la mediana (Q2), que divide la distribución en dos partes iguales."
+  },
+  {
+    "id": 279,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Área del sector circular",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuál es el área de un sector circular con radio 6 y ángulo central 60°? (π≈3,14)",
+    "alternativas": [
+      "6,28",
+      "9,42",
+      "18,84",
+      "56,52"
+    ],
+    "respuesta_correcta": "18,84",
+    "explicacion": "Área sector = (θ/360°)×π×r² = (60/360)×3,14×36 = (1/6)×113,04 = 18,84."
+  },
+  {
+    "id": 280,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Conjunto de números",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál de los siguientes números NO es entero?",
+    "alternativas": [
+      "−5",
+      "0",
+      "7",
+      "2,5"
+    ],
+    "respuesta_correcta": "2,5",
+    "explicacion": "Los números enteros son: ...−2, −1, 0, 1, 2, 3... El 2,5 es decimal y no pertenece al conjunto de los enteros."
+  },
+  {
+    "id": 281,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Álgebra",
+    "subtema": "Sucesiones aritméticas",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "En la sucesión aritmética 4, 9, 14, 19, ..., ¿cuál es el término número 10?",
+    "alternativas": [
+      "44",
+      "49",
+      "54",
+      "59"
+    ],
+    "respuesta_correcta": "49",
+    "explicacion": "aₙ = a₁ + (n−1)×d = 4 + (10−1)×5 = 4 + 45 = 49."
+  },
+  {
+    "id": 282,
+    "asignatura": "matematica_m1",
+    "tema": "Probabilidades y Estadística",
+    "eje_tematico": "Probabilidades",
+    "subtema": "Permutaciones",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿De cuántas formas distintas pueden ordenarse las letras de la palabra PATO?",
+    "alternativas": [
+      "4",
+      "12",
+      "24",
+      "48"
+    ],
+    "respuesta_correcta": "24",
+    "explicacion": "La palabra PATO tiene 4 letras distintas. Las permutaciones son 4! = 4×3×2×1 = 24."
+  },
+  {
+    "id": 283,
+    "asignatura": "matematica_m1",
+    "tema": "Geometría",
+    "eje_tematico": "Geometría",
+    "subtema": "Razones trigonométricas",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "En un triángulo rectángulo, si cos(θ) = 4/5, ¿cuánto es sen(θ)?",
+    "alternativas": [
+      "1/5",
+      "2/5",
+      "3/5",
+      "4/5"
+    ],
+    "respuesta_correcta": "3/5",
+    "explicacion": "Usando la identidad: sen²(θ)+cos²(θ)=1. sen²(θ)=1−16/25=9/25. sen(θ)=3/5."
+  },
+  {
+    "id": 284,
+    "asignatura": "matematica_m1",
+    "tema": "Álgebra y Funciones",
+    "eje_tematico": "Funciones",
+    "subtema": "Función raíz cuadrada",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuál es el dominio de f(x) = √(2x − 6)?",
+    "alternativas": [
+      "x ≥ 0",
+      "x ≥ 3",
+      "x > 3",
+      "x ≤ 3"
+    ],
+    "respuesta_correcta": "x ≥ 3",
+    "explicacion": "Para que la raíz esté definida: 2x−6 ≥ 0 → 2x ≥ 6 → x ≥ 3."
+  },
+  {
+    "id": 285,
+    "asignatura": "matematica_m1",
+    "tema": "Números",
+    "eje_tematico": "Números",
+    "subtema": "Jerarquía de operaciones",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuánto es 3 + 4² ÷ 2 − 1?",
+    "alternativas": [
+      "10",
+      "11",
+      "18",
+      "24"
+    ],
+    "respuesta_correcta": "10",
+    "explicacion": "Primero potencia: 4²=16. Luego división: 16÷2=8. Luego suma/resta: 3+8−1=10."
   }
 ]

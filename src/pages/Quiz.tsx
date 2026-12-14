@@ -1,4 +1,4 @@
-import { useEffect, useCallback } from 'react'
+import { useEffect, useCallback, useRef } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { ChevronLeft, ChevronRight, SkipForward, Flag } from 'lucide-react'
@@ -15,33 +15,42 @@ export default function Quiz() {
   const { subject } = useParams<{ subject: string }>()
   const navigate = useNavigate()
   const { session, currentIndex, showExplanation, isFinished,
-          answer, next, prev, skip, toggleExplanation, finishSession, reset } = useQuizStore()
+          answer, next, prev, skip, goTo, toggleExplanation, finishSession, reset } = useQuizStore()
   const { addResult, checkAchievements, stats, profile } = useAppStore()
 
   const cfg = subject ? SUBJECTS_CONFIG[subject as keyof typeof SUBJECTS_CONFIG] : null
   const tiempoTotal = cfg ? cfg.tiempoEnsayo * 60 : 7200
 
+  // Solo el ensayo completo lleva cronómetro; la práctica rápida y por tema no tienen límite
+  const conTiempo = session?.modoEnsayo === 'completo'
   const timer = useTimer({
-    initialSeconds: session?.modoEnsayo === 'rapido' ? 600 : tiempoTotal,
-    autoStart: true,
+    initialSeconds: tiempoTotal,
+    autoStart: conTiempo,
     onExpire: () => finishSession(),
   })
   const stopwatch = useStopwatch()
 
+  // Marca que el ensayo ya se guardó y se navegó a resultados.
+  // Evita que, al limpiar la sesión, el redireccionamiento de abajo mande al estudiante a /subjects
+  // en vez de mostrarle su resultado, y evita guardar el mismo ensayo dos veces.
+  const terminado = useRef(false)
+
   // Redirigir si no hay sesión
   useEffect(() => {
-    if (!session && !isFinished) navigate('/subjects')
+    if (!session && !isFinished && !terminado.current) navigate('/subjects')
   }, [session, isFinished, navigate])
 
   // Al finalizar, calcular resultado y guardar
   useEffect(() => {
-    if (isFinished && session?.completado) {
+    if (isFinished && session?.completado && !terminado.current) {
+      terminado.current = true
       const resultado = calcularResultado(session)
       addResult(resultado)
       const newAchievements = checkAchievements()
 
-      // Enviar puntaje al ranking global (Supabase)
-      submitScore({
+      // Enviar puntaje al ranking global (Supabase).
+      // Solo ensayos completos, para que 10 preguntas de práctica no compitan con un ensayo real.
+      if (session.modoEnsayo === 'completo') submitScore({
         nombre: profile.nombre || 'Estudiante',
         colegio: profile.colegio || '',
         asignatura: session.asignatura,
@@ -53,7 +62,7 @@ export default function Quiz() {
         fecha: new Date().toLocaleDateString('es-CL'),
       })
 
-      navigate(`/results/${session.id}`, { state: { resultado, newAchievements } })
+      navigate(`/results/${session.id}`, { replace: true, state: { resultado, newAchievements } })
       reset()
     }
   }, [isFinished, session, addResult, checkAchievements, navigate, reset, profile])
@@ -79,6 +88,7 @@ export default function Quiz() {
           <button
             onClick={() => { if (window.confirm('¿Salir del ensayo? Se perderá tu progreso.')) { reset(); navigate('/subjects') } }}
             className="btn-ghost p-2"
+            aria-label="Salir del ensayo"
           >
             <ChevronLeft size={20} />
           </button>
@@ -87,7 +97,7 @@ export default function Quiz() {
             {session.nombreAsignatura}
           </p>
 
-          {session.modoEnsayo !== 'rapido' && (
+          {conTiempo && (
             <QuizTimer
               remaining={timer.remaining}
               total={tiempoTotal}
@@ -169,6 +179,9 @@ export default function Quiz() {
               return (
                 <button
                   key={q.id}
+                  onClick={() => goTo(i)}
+                  aria-label={`Ir a la pregunta ${i + 1}${ans ? (isCorrect ? ', correcta' : ', incorrecta') : ', sin responder'}`}
+                  aria-current={i === currentIndex ? 'step' : undefined}
                   className={`w-7 h-7 rounded-lg text-xs font-bold transition-all ${
                     i === currentIndex ? 'ring-2 ring-primary-500 scale-110' :
                     !ans ? 'bg-gray-100 dark:bg-gray-800 text-gray-400' :

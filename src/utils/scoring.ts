@@ -1,19 +1,19 @@
 import type { Question, QuizSession, QuizResult, ResultadoPorTema } from '@/types'
 
-// Convierte puntaje bruto a puntaje PAES estimado (150–1000)
+// Convierte puntaje bruto a puntaje PAES estimado (100–1000, escala oficial PAES)
 export function calcularPuntajePAES(correctas: number, total: number): number {
-  if (total === 0) return 150
+  if (total === 0) return 100
   const porcentaje = correctas / total
   // Curva PAES aproximada basada en tablas históricas DEMRE
   // La distribución no es lineal: el rango 40-70% acumula la mayoría de puntajes
   const raw = porcentaje * 100
   let puntaje: number
-  if (raw < 20)       puntaje = 150 + raw * 2.5
+  if (raw < 20)       puntaje = 100 + raw * 5
   else if (raw < 40)  puntaje = 200 + (raw - 20) * 7.5
   else if (raw < 60)  puntaje = 350 + (raw - 40) * 8.5
   else if (raw < 80)  puntaje = 520 + (raw - 60) * 9
   else                puntaje = 700 + (raw - 80) * 15
-  return Math.min(1000, Math.max(150, Math.round(puntaje)))
+  return Math.min(1000, Math.max(100, Math.round(puntaje)))
 }
 
 // Convierte puntaje PAES a nota equivalente (1.0–7.0)

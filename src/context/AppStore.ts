@@ -25,20 +25,21 @@ export const SUBJECTS_CONFIG = {
     color: 'text-blue-500',
     gradiente: 'from-blue-500 to-indigo-600',
     iconEmoji: '📐',
-    tiempoEnsayo: 150,
+    tiempoEnsayo: 140,   // DEMRE: 2 h 20 min
     preguntasEnsayo: 65,
     temas: ['Números', 'Álgebra y Funciones', 'Geometría', 'Probabilidades y Estadística'],
   },
   matematica_m2: {
     id: 'matematica_m2' as SubjectId,
     nombre: 'Matemática M2',
-    descripcion: 'Álgebra lineal, cálculo y geometría analítica',
+    descripcion: 'Logaritmos, funciones, trigonometría y probabilidad condicional',
     color: 'text-purple-500',
     gradiente: 'from-purple-500 to-violet-600',
     iconEmoji: '📊',
-    tiempoEnsayo: 150,
-    preguntasEnsayo: 65,
-    temas: ['Álgebra', 'Geometría Analítica', 'Cálculo Diferencial', 'Vectores y Matrices'],
+    tiempoEnsayo: 140,   // DEMRE: 2 h 20 min
+    preguntasEnsayo: 55,
+    // Ejes del temario DEMRE M2 (no incluye cálculo, vectores ni matrices)
+    temas: ['Números', 'Álgebra y Funciones', 'Geometría', 'Probabilidades y Estadística'],
   },
   lectora: {
     id: 'lectora' as SubjectId,
@@ -47,8 +48,8 @@ export const SUBJECTS_CONFIG = {
     color: 'text-emerald-500',
     gradiente: 'from-emerald-500 to-teal-600',
     iconEmoji: '📖',
-    tiempoEnsayo: 130,
-    preguntasEnsayo: 57,
+    tiempoEnsayo: 150,   // DEMRE: 2 h 30 min
+    preguntasEnsayo: 65,
     temas: ['Localización', 'Interpretación', 'Reflexión y Evaluación'],
   },
   ciencias: {
@@ -58,7 +59,7 @@ export const SUBJECTS_CONFIG = {
     color: 'text-rose-500',
     gradiente: 'from-rose-500 to-pink-600',
     iconEmoji: '🔬',
-    tiempoEnsayo: 160,
+    tiempoEnsayo: 160,   // DEMRE: 2 h 40 min
     preguntasEnsayo: 80,
     temas: ['Biología', 'Física', 'Química'],
   },
@@ -69,7 +70,7 @@ export const SUBJECTS_CONFIG = {
     color: 'text-amber-500',
     gradiente: 'from-amber-500 to-orange-600',
     iconEmoji: '🌎',
-    tiempoEnsayo: 160,
+    tiempoEnsayo: 120,   // DEMRE: 2 h
     preguntasEnsayo: 65,
     temas: ['Historia de Chile', 'Historia Universal', 'Geografía', 'Formación Ciudadana'],
   },
@@ -191,9 +192,11 @@ export const useAppStore = create<AppState>()(
           racha_7:        stats.racha >= 7,
           puntaje_700:    stats.puntajeMaximo >= 700,
           puntaje_850:    stats.puntajeMaximo >= 850,
-          perfecto:       stats.historial.some(r => r.correctas === r.totalPreguntas),
+          perfecto:       stats.historial.some(r => r.totalPreguntas >= 10 && r.correctas === r.totalPreguntas),
           todas_materias: Object.keys(stats.porAsignatura).length >= 5,
           velocista:      stats.historial.some(r =>
+            r.totalPreguntas >= SUBJECTS_CONFIG[r.asignatura].preguntasEnsayo &&
+            r.omitidas === 0 &&
             r.tiempoTotal < (SUBJECTS_CONFIG[r.asignatura].tiempoEnsayo * 60) / 2
           ),
           madrugador: stats.historial.some(r => new Date(r.fecha).getHours() < 8),

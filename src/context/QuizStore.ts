@@ -1,6 +1,13 @@
 import { create } from 'zustand'
 import type { Question, QuizSession, SubjectId } from '@/types'
-import { v4 as uuid } from 'uuid'
+import { shuffleArray } from '@/utils/adaptive'
+
+// En los bancos la respuesta correcta suele quedar en la misma posición (A o B).
+// Se barajan las alternativas de cada pregunta al iniciar el ensayo para que la letra no delate la respuesta.
+// La corrección compara por texto, así que barajar no afecta el puntaje.
+function barajarAlternativas(preguntas: Question[]): Question[] {
+  return preguntas.map(q => ({ ...q, alternativas: shuffleArray(q.alternativas) }))
+}
 
 interface QuizState {
   session: QuizSession | null
@@ -13,6 +20,7 @@ interface QuizState {
   next: () => void
   prev: () => void
   skip: () => void
+  goTo: (index: number) => void
   toggleExplanation: () => void
   finishSession: () => void
   reset: () => void
@@ -27,11 +35,11 @@ export const useQuizStore = create<QuizState>((set, get) => ({
   startSession: (asignatura, nombreAsignatura, preguntas, modoEnsayo) => {
     set({
       session: {
-        id: uuid(),
+        id: crypto.randomUUID(),
         asignatura,
         nombreAsignatura,
         fecha: new Date().toISOString(),
-        preguntas,
+        preguntas: barajarAlternativas(preguntas),
         respuestas: {},
         tiempoTotal: 0,
         tiempoPorPregunta: {},
@@ -72,6 +80,14 @@ export const useQuizStore = create<QuizState>((set, get) => ({
   },
 
   skip: () => get().next(),
+
+  goTo: (index) => {
+    const { session } = get()
+    if (!session) return
+    if (index >= 0 && index < session.preguntas.length) {
+      set({ currentIndex: index, showExplanation: false })
+    }
+  },
 
   toggleExplanation: () => set((s) => ({ showExplanation: !s.showExplanation })),
 

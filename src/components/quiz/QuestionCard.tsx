@@ -57,11 +57,9 @@ export default function QuestionCard({
         <span className={clsx('badge', difficultyConfig[question.dificultad].color)}>
           {difficultyConfig[question.dificultad].label}
         </span>
-        {question.anio && (
-          <span className="badge bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400">
-            DEMRE {question.anio}
-          </span>
-        )}
+        <span className="badge bg-gray-100 dark:bg-gray-800 text-gray-600 dark:text-gray-400">
+          Estilo PAES
+        </span>
         <span className="ml-auto text-sm text-gray-400 font-medium">
           {questionNumber} / {total}
         </span>
@@ -76,8 +74,9 @@ export default function QuestionCard({
       <div className="flex flex-col gap-3">
         {question.alternativas.map((alt, i) => (
           <button
-            key={alt}
+            key={`${i}-${alt}`}
             onClick={() => !answered && onAnswer(alt)}
+            aria-label={`Alternativa ${LABELS[i]}: ${alt}`}
             disabled={answered}
             className={clsx(
               'alternative-btn flex items-center gap-3 p-4 rounded-xl border-2 text-left transition-all duration-200',

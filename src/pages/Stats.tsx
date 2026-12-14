@@ -84,7 +84,7 @@ export default function Stats() {
               <LineChart data={lineData}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb44" />
                 <XAxis dataKey="fecha" tick={{ fontSize: 10, fill: '#9ca3af' }} />
-                <YAxis domain={[150, 1000]} tick={{ fontSize: 10, fill: '#9ca3af' }} />
+                <YAxis domain={[100, 1000]} tick={{ fontSize: 10, fill: '#9ca3af' }} />
                 <Tooltip
                   contentStyle={{ borderRadius: 12, border: 'none', background: '#1a1a2e', color: '#f0f0ff', fontSize: 12 }}
                   formatter={(v: number) => [`${v} pts`, 'Puntaje']}

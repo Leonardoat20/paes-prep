@@ -24,6 +24,9 @@ export default function Settings() {
       </div>
       <button
         onClick={onToggle}
+        role="switch"
+        aria-checked={on}
+        aria-label={label}
         className={`w-12 h-6 rounded-full transition-colors duration-300 relative ${on ? 'bg-primary-500' : 'bg-gray-300 dark:bg-gray-600'}`}
       >
         <div className={`absolute top-1 w-4 h-4 rounded-full bg-white shadow-sm transition-transform duration-300 ${on ? 'translate-x-7' : 'translate-x-1'}`} />
@@ -110,7 +113,7 @@ export default function Settings() {
             <p>Versión: 1.0.0</p>
             <p>Ensayos realizados: {stats.totalEnsayos}</p>
             <p>Preguntas practicadas: {stats.totalPreguntas}</p>
-            <p className="text-xs mt-2">Las preguntas están basadas en los modelos oficiales PAES publicados por el DEMRE.</p>
+            <p className="text-xs mt-2">Preguntas de práctica elaboradas según los temarios PAES publicados por el DEMRE.</p>
           </div>
         </div>
 

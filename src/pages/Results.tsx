@@ -6,7 +6,6 @@ import type { QuizResult } from '@/types'
 import { useAppStore } from '@/context/AppStore'
 import ScoreCard from '@/components/results/ScoreCard'
 import AnalysisReport from '@/components/results/AnalysisReport'
-import { exportResultadoPDF } from '@/utils/pdfExport'
 import { ACHIEVEMENTS } from '@/context/AppStore'
 
 export default function Results() {
@@ -34,15 +33,23 @@ export default function Results() {
     )
   }
 
-  const handleExportPDF = () => exportResultadoPDF(result, `${profile.nombre} ${profile.apellido}`)
+  // jsPDF pesa ~400 kB: se carga solo cuando el estudiante pide el PDF
+  const handleExportPDF = async () => {
+    const { exportResultadoPDF } = await import('@/utils/pdfExport')
+    exportResultadoPDF(result, `${profile.nombre} ${profile.apellido}`.trim())
+  }
 
   const handleShare = async () => {
     const text = `¡Obtuve ${result.puntajePaes} puntos en ${result.nombreAsignatura} en PAES Prep! 🎓`
-    if (navigator.share) {
-      await navigator.share({ title: 'PAES Prep', text })
-    } else {
-      await navigator.clipboard.writeText(text)
-      alert('¡Texto copiado al portapapeles!')
+    try {
+      if (navigator.share) {
+        await navigator.share({ title: 'PAES Prep', text })
+      } else {
+        await navigator.clipboard.writeText(text)
+        alert('¡Texto copiado al portapapeles!')
+      }
+    } catch {
+      // El estudiante canceló el menú de compartir o el navegador no dio permiso: no es un error
     }
   }
 
@@ -63,7 +70,7 @@ export default function Results() {
                   <Trophy size={18} className="text-yellow-500" />
                   <p className="font-bold text-yellow-700 dark:text-yellow-400">¡Nuevo{newAchievements.length > 1 ? 's' : ''} Logro{newAchievements.length > 1 ? 's' : ''}!</p>
                 </div>
-                <button onClick={() => setShowNewAchievements(false)} className="text-gray-400 hover:text-gray-600">✕</button>
+                <button onClick={() => setShowNewAchievements(false)} className="text-gray-400 hover:text-gray-600" aria-label="Cerrar aviso de logros">✕</button>
               </div>
               <div className="flex gap-2 flex-wrap">
                 {newAchievements.map(id => {
@@ -91,8 +98,8 @@ export default function Results() {
             <p className="text-sm text-gray-500 dark:text-gray-400">{result.nombreAsignatura}</p>
           </div>
           <div className="flex gap-2">
-            <button onClick={handleShare} className="btn-ghost p-2"><Share2 size={18} /></button>
-            <button onClick={handleExportPDF} className="btn-ghost p-2"><Download size={18} /></button>
+            <button onClick={handleShare} className="btn-ghost p-2" aria-label="Compartir resultado"><Share2 size={18} /></button>
+            <button onClick={handleExportPDF} className="btn-ghost p-2" aria-label="Descargar informe PDF"><Download size={18} /></button>
           </div>
         </div>
 

@@ -1,42 +1,2301 @@
 [
-  {"id":501,"asignatura":"historia","tema":"Historia de Chile","eje_tematico":"Historia de Chile","subtema":"Período Prehispánico","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué pueblo indígena habitaba el norte de Chile antes de la llegada de los españoles y fue conquistado por el Imperio Inca?","alternativas":["Mapuche","Atacameño","Selknam","Tehuelche"],"respuesta_correcta":"Atacameño","explicacion":"Los atacameños (o kunza) habitaban el norte de Chile y fueron incorporados al Imperio Inca (Tawantinsuyo) antes de la llegada española. Se establecieron principalmente en el desierto de Atacama."},
-  {"id":502,"asignatura":"historia","tema":"Historia de Chile","eje_tematico":"Historia de Chile","subtema":"Conquista","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Quién fue el conquistador español que fundó Santiago de Chile en 1541?","alternativas":["Hernán Cortés","Diego de Almagro","Pedro de Valdivia","Francisco Pizarro"],"respuesta_correcta":"Pedro de Valdivia","explicacion":"Pedro de Valdivia fundó la ciudad de Santiago el 12 de febrero de 1541, a orillas del río Mapocho. Es considerado el conquistador y primer gobernador de Chile."},
-  {"id":503,"asignatura":"historia","tema":"Historia de Chile","eje_tematico":"Historia de Chile","subtema":"Período Colonial","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué fue la encomienda en el período colonial chileno?","alternativas":["Una forma de distribución de tierras entre colonos","La asignación de indígenas a un español para trabajar a cambio de evangelización","Un tribunal de la Iglesia Católica","Un sistema de cultivo agrícola introducido por los españoles"],"respuesta_correcta":"La asignación de indígenas a un español para trabajar a cambio de evangelización","explicacion":"La encomienda era un sistema por el cual la Corona asignaba indígenas a un encomendero (español) quien debía evangelizarlos y protegerlos. En la práctica fue un sistema de trabajo forzado."},
-  {"id":504,"asignatura":"historia","tema":"Historia de Chile","eje_tematico":"Historia de Chile","subtema":"Independencia","dificultad":"baja","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿En qué año Chile proclamó su Independencia formal?","alternativas":["1810","1814","1818","1825"],"respuesta_correcta":"1818","explicacion":"Chile proclamó su Independencia el 12 de febrero de 1818, tras la victoria en la Batalla de Chacabuco (1817). El 1810 fue la Primera Junta Nacional de Gobierno, no la independencia formal."},
-  {"id":505,"asignatura":"historia","tema":"Historia de Chile","eje_tematico":"Historia de Chile","subtema":"Siglo XIX","dificultad":"alta","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Cuál fue el principal conflicto armado de Chile en el siglo XIX y cuáles países enfrentó?","alternativas":["Guerra del Pacífico contra Perú y Bolivia (1879-1884)","Guerra contra Argentina por la Patagonia","Guerra Civil de 1891","Guerra de la Independencia contra España"],"respuesta_correcta":"Guerra del Pacífico contra Perú y Bolivia (1879-1884)","explicacion":"La Guerra del Pacífico (1879-1884) enfrentó a Chile contra la alianza de Perú y Bolivia. Chile ganó y obtuvo los territorios de Tarapacá, Antofagasta y Arica, lo que convirtió a Bolivia en un país sin acceso al mar."},
-  {"id":506,"asignatura":"historia","tema":"Historia de Chile","eje_tematico":"Historia de Chile","subtema":"Crisis Parlamentaria","dificultad":"alta","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué fue la Guerra Civil de 1891 en Chile?","alternativas":["Una guerra contra Argentina","Un enfrentamiento entre el presidente Balmaceda y el Congreso que terminó con el suicidio del presidente","Una revolución popular obrera","Un conflicto por el salitre entre mineros y empresas extranjeras"],"respuesta_correcta":"Un enfrentamiento entre el presidente Balmaceda y el Congreso que terminó con el suicidio del presidente","explicacion":"La Guerra Civil de 1891 fue un conflicto entre el presidente Balmaceda (que defendía el poder ejecutivo) y el Congreso. Triunfó el bando congresista y Balmaceda se suicidó. Inició el período parlamentario."},
-  {"id":507,"asignatura":"historia","tema":"Historia de Chile","eje_tematico":"Historia de Chile","subtema":"Cuestión Social","dificultad":"alta","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué fue la 'Cuestión Social' en Chile a principios del siglo XX?","alternativas":["Un debate filosófico sobre la identidad nacional","El conjunto de problemas sociales generados por la industrialización: pobreza, hacinamiento y explotación laboral","Una reforma constitucional para ampliar el voto","El debate sobre la separación Iglesia-Estado"],"respuesta_correcta":"El conjunto de problemas sociales generados por la industrialización: pobreza, hacinamiento y explotación laboral","explicacion":"La Cuestión Social describía las precarias condiciones de vida y trabajo de los obreros chilenos a comienzos del siglo XX: hacinamiento, trabajo infantil, jornadas extenuantes, sin protección laboral. Dio origen al movimiento obrero organizado."},
-  {"id":508,"asignatura":"historia","tema":"Historia de Chile","eje_tematico":"Historia de Chile","subtema":"Siglo XX","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué fue la matanza de la Escuela Santa María de Iquique (1907)?","alternativas":["Una batalla de la Guerra del Pacífico","La represión violenta del Estado contra obreros salitreros en huelga","Un incendio accidental en una escuela","Un terremoto que destruyó Iquique"],"respuesta_correcta":"La represión violenta del Estado contra obreros salitreros en huelga","explicacion":"El 21 de diciembre de 1907, el Ejército abrió fuego contra miles de obreros salitreros y sus familias refugiados en la Escuela Santa María de Iquique. Fue una de las mayores masacres de trabajadores en la historia de Chile."},
-  {"id":509,"asignatura":"historia","tema":"Historia de Chile","eje_tematico":"Historia de Chile","subtema":"Constitución 1925","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Cuál fue la relevancia de la Constitución de 1925 para Chile?","alternativas":["Estableció el parlamentarismo como sistema de gobierno","Separó la Iglesia del Estado y fortaleció el poder ejecutivo presidencial","Creó el Congreso Nacional por primera vez","Otorgó el voto a las mujeres"],"respuesta_correcta":"Separó la Iglesia del Estado y fortaleció el poder ejecutivo presidencial","explicacion":"La Constitución de 1925, impulsada por Arturo Alessandri Palma, separó formalmente la Iglesia del Estado, restableció el presidencialismo (fin al parlamentarismo) y estableció derechos sociales."},
-  {"id":510,"asignatura":"historia","tema":"Historia de Chile","eje_tematico":"Historia de Chile","subtema":"Gobierno de Allende","dificultad":"alta","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Cuál fue el principal proyecto económico del gobierno de Salvador Allende (1970-1973)?","alternativas":["La privatización de empresas estatales","La chilenización del cobre","La vía chilena al socialismo, con nacionalización del cobre y reformas estructurales","La firma de tratados de libre comercio con EE.UU."],"respuesta_correcta":"La vía chilena al socialismo, con nacionalización del cobre y reformas estructurales","explicacion":"Allende impulsó la 'vía chilena al socialismo': la nacionalización total del cobre (aprobada por unanimidad en el Congreso), profundización de la reforma agraria y estatización de la banca, por medios democráticos."},
-  {"id":511,"asignatura":"historia","tema":"Historia de Chile","eje_tematico":"Historia de Chile","subtema":"Dictadura Militar","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué ocurrió el 11 de septiembre de 1973 en Chile?","alternativas":["Se aprobó la Constitución de 1980","Las Fuerzas Armadas derrocaron al presidente Allende mediante un golpe de Estado","Murió el general Pinochet","Se realizó el plebiscito que terminó con la dictadura"],"respuesta_correcta":"Las Fuerzas Armadas derrocaron al presidente Allende mediante un golpe de Estado","explicacion":"El 11 de septiembre de 1973, las Fuerzas Armadas encabezadas por el general Pinochet dieron un golpe de Estado que derrocó al gobierno democrático de Allende. El presidente murió durante el bombardeo al Palacio de La Moneda."},
-  {"id":512,"asignatura":"historia","tema":"Historia de Chile","eje_tematico":"Historia de Chile","subtema":"Transición democrática","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué fue el Plebiscito de 1988 en Chile?","alternativas":["Una elección presidencial","Una votación para aprobar o rechazar la continuidad de Pinochet en el poder","Un referéndum sobre una nueva constitución","Una consulta sobre la pena de muerte"],"respuesta_correcta":"Una votación para aprobar o rechazar la continuidad de Pinochet en el poder","explicacion":"El plebiscito del 5 de octubre de 1988 preguntó si Pinochet debía continuar 8 años más en el poder. El 'No' ganó con el 56% de los votos, lo que inició la transición a la democracia."},
-  {"id":513,"asignatura":"historia","tema":"Historia de Chile","eje_tematico":"Historia de Chile","subtema":"Chile contemporáneo","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué fue el proceso constituyente iniciado en Chile en 2020?","alternativas":["Una reforma del sistema electoral","El proceso para redactar una nueva Constitución a partir del estallido social de 2019","La creación de nuevas regiones administrativas","Una reforma al sistema de pensiones"],"respuesta_correcta":"El proceso para redactar una nueva Constitución a partir del estallido social de 2019","explicacion":"Tras el estallido social de octubre de 2019, se acordó un proceso constituyente. En el plebiscito de octubre 2020, el 78% votó por 'Apruebo' una nueva constitución. La propuesta redactada fue rechazada en septiembre de 2022."},
-  {"id":514,"asignatura":"historia","tema":"Historia Universal","eje_tematico":"Historia Universal","subtema":"Edad Antigua","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Cuál fue el aporte principal de la civilización griega a la cultura occidental?","alternativas":["La invención de la escritura cuneiforme","La democracia, la filosofía y el pensamiento racional","El monoteísmo y las leyes religiosas","La arquitectura de pirámides"],"respuesta_correcta":"La democracia, la filosofía y el pensamiento racional","explicacion":"Grecia antigua aportó la democracia (Atenas), la filosofía (Sócrates, Platón, Aristóteles), la ciencia racional, la literatura (Homero) y el arte, bases fundamentales de la civilización occidental."},
-  {"id":515,"asignatura":"historia","tema":"Historia Universal","eje_tematico":"Historia Universal","subtema":"Imperio Romano","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Cuál fue una contribución duradera del Imperio Romano a la civilización occidental?","alternativas":["La invención de la imprenta","El derecho romano, base de los sistemas legales modernos","La Revolución Industrial","El sistema feudal medieval"],"respuesta_correcta":"El derecho romano, base de los sistemas legales modernos","explicacion":"El Derecho Romano (corpus juris civilis) es la base de los sistemas legales de la mayoría de los países occidentales. Roma también aportó la arquitectura, la ingeniería, el latín (origen del español) y el concepto de ciudadanía."},
-  {"id":516,"asignatura":"historia","tema":"Historia Universal","eje_tematico":"Historia Universal","subtema":"Edad Media","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué fue el feudalismo en la Edad Media?","alternativas":["Un sistema de comercio libre entre ciudades","Un sistema político-económico basado en vínculos de vasallaje y propiedad de la tierra","Una forma de gobierno democrático en Europa","Un sistema de esclavitud romano"],"respuesta_correcta":"Un sistema político-económico basado en vínculos de vasallaje y propiedad de la tierra","explicacion":"El feudalismo fue el sistema social, político y económico predominante en Europa medieval (siglos IX-XV), basado en relaciones de dependencia entre señores feudales y vasallos, con la tierra como base de la economía."},
-  {"id":517,"asignatura":"historia","tema":"Historia Universal","eje_tematico":"Historia Universal","subtema":"Expansión europea","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué motivaciones principales impulsaron los viajes de exploración europeos del siglo XV?","alternativas":["Solo la curiosidad científica","Búsqueda de rutas comerciales a Asia, riquezas y evangelización","El deseo de escapar de guerras europeas","La búsqueda de conocimientos astronómicos"],"respuesta_correcta":"Búsqueda de rutas comerciales a Asia, riquezas y evangelización","explicacion":"Las tres motivaciones principales fueron: comerciales (rutas a las Indias para el comercio de especias), económicas (oro y riquezas) y religiosas (evangelización). Esta tríada se resume en 'las 3 G': Gloria, Dios y Gold."},
-  {"id":518,"asignatura":"historia","tema":"Historia Universal","eje_tematico":"Historia Universal","subtema":"Revolución Francesa","dificultad":"alta","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Cuáles son los tres principios de la Revolución Francesa que influenciaron al mundo?","alternativas":["Fe, esperanza y caridad","Libertad, igualdad y fraternidad","Nación, Estado e Iglesia","Pueblo, rey y nobleza"],"respuesta_correcta":"Libertad, igualdad y fraternidad","explicacion":"'Liberté, égalité, fraternité' fue el lema de la Revolución Francesa (1789) y se convirtió en el fundamento ideológico de los sistemas democráticos modernos, inspirando independencias y reformas en todo el mundo."},
-  {"id":519,"asignatura":"historia","tema":"Historia Universal","eje_tematico":"Historia Universal","subtema":"Imperialismo","dificultad":"alta","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Cuál fue la principal consecuencia del imperialismo europeo del siglo XIX para los pueblos colonizados?","alternativas":["El desarrollo económico igualitario","La explotación de recursos, imposición cultural y desestructuración de sociedades locales","La instauración de democracias participativas","La mejora del nivel de vida de toda la población"],"respuesta_correcta":"La explotación de recursos, imposición cultural y desestructuración de sociedades locales","explicacion":"El imperialismo del siglo XIX implicó la dominación política, la explotación económica de materias primas, la imposición del idioma y cultura europeos, y la desestructuración de las sociedades y economías locales de África, Asia y Oceanía."},
-  {"id":520,"asignatura":"historia","tema":"Historia Universal","eje_tematico":"Historia Universal","subtema":"Primera Guerra Mundial","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Cuál fue el detonante inmediato de la Primera Guerra Mundial?","alternativas":["La invasión alemana de Francia","El asesinato del archiduque Francisco Fernando en Sarajevo","El hundimiento del Titanic","La crisis económica de 1913"],"respuesta_correcta":"El asesinato del archiduque Francisco Fernando en Sarajevo","explicacion":"El 28 de junio de 1914, el heredero al trono austro-húngaro, Francisco Fernando, fue asesinado en Sarajevo. Esto activó el sistema de alianzas y desencadenó la Primera Guerra Mundial."},
-  {"id":521,"asignatura":"historia","tema":"Historia Universal","eje_tematico":"Historia Universal","subtema":"Revolución Rusa","dificultad":"alta","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué estableció el régimen soviético tras la Revolución Rusa de 1917?","alternativas":["Una monarquía constitucional","Un sistema de partido único basado en el marxismo-leninismo con economía planificada","Una democracia parlamentaria liberal","Un sistema feudal modernizado"],"respuesta_correcta":"Un sistema de partido único basado en el marxismo-leninismo con economía planificada","explicacion":"La Revolución Bolchevique de octubre de 1917 estableció el primer Estado comunista, la Unión Soviética (URSS), con partido único (Partido Comunista), economía planificada centralmente y supresión de la propiedad privada."},
-  {"id":522,"asignatura":"historia","tema":"Historia Universal","eje_tematico":"Historia Universal","subtema":"Totalitarismos","dificultad":"alta","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué característica común tenían el fascismo italiano y el nazismo alemán?","alternativas":["Eran regímenes democráticos","Eran partidos socialistas moderados","Eran regímenes totalitarios, nacionalistas y antidemocráticos","Propugnaban la economía libre de mercado"],"respuesta_correcta":"Eran regímenes totalitarios, nacionalistas y antidemocráticos","explicacion":"Tanto el fascismo de Mussolini como el nazismo de Hitler fueron regímenes totalitarios: control total del Estado, partido único, culto al líder, nacionalismo extremo, supresión de libertades y uso del terror."},
-  {"id":523,"asignatura":"historia","tema":"Historia Universal","eje_tematico":"Historia Universal","subtema":"Segunda Guerra Mundial","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué fue el Plan Marshall y cuál era su objetivo?","alternativas":["Un plan militar para invadir la URSS","Un plan económico de EE.UU. para reconstruir Europa occidental tras la Segunda Guerra Mundial","Un tratado de paz entre los países beligerantes","Un acuerdo nuclear entre las potencias"],"respuesta_correcta":"Un plan económico de EE.UU. para reconstruir Europa occidental tras la Segunda Guerra Mundial","explicacion":"El Plan Marshall (1948) fue un programa de ayuda económica estadounidense para la reconstrucción de Europa occidental. Tenía también el objetivo estratégico de evitar que los países empobrecidos cayeran bajo la influencia soviética."},
-  {"id":524,"asignatura":"historia","tema":"Historia Universal","eje_tematico":"Historia Universal","subtema":"ONU","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Por qué fue creada la ONU en 1945?","alternativas":["Para regular el comercio internacional exclusivamente","Para mantener la paz y seguridad internacional tras los horrores de la Segunda Guerra Mundial","Para coordinar la economía mundial","Para supervisar las elecciones en los países"],"respuesta_correcta":"Para mantener la paz y seguridad internacional tras los horrores de la Segunda Guerra Mundial","explicacion":"La Organización de las Naciones Unidas fue fundada en 1945 con el objetivo principal de mantener la paz y seguridad internacional, promover los derechos humanos y facilitar la cooperación entre naciones."},
-  {"id":525,"asignatura":"historia","tema":"Historia Universal","eje_tematico":"Historia Universal","subtema":"Guerra Fría","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Por qué la Guerra Fría se denomina 'fría'?","alternativas":["Porque ocurrió en países con clima frío","Porque no hubo confrontación militar directa entre EE.UU. y la URSS","Porque duró poco tiempo","Porque fue un conflicto económico sin consecuencias políticas"],"respuesta_correcta":"Porque no hubo confrontación militar directa entre EE.UU. y la URSS","explicacion":"La Guerra Fría (1947-1991) fue un enfrentamiento ideológico, político y tecnológico entre EE.UU. y la URSS. Se llama 'fría' porque ambas potencias nunca se enfrentaron militarmente de forma directa, aunque sí en conflictos indirectos (Corea, Vietnam, Cuba)."},
-  {"id":526,"asignatura":"historia","tema":"Historia Universal","eje_tematico":"Historia Universal","subtema":"Caída del Muro de Berlín","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué simbolizó la caída del Muro de Berlín en 1989?","alternativas":["El inicio de la Guerra Fría","El fin del bloque soviético y la reunificación alemana","El inicio de la Segunda Guerra Mundial","La independencia de Alemania Oriental"],"respuesta_correcta":"El fin del bloque soviético y la reunificación alemana","explicacion":"La caída del Muro de Berlín el 9 de noviembre de 1989 simbolizó el colapso del comunismo en Europa del Este y marcó el fin de la Guerra Fría. Alemania se reunificó en 1990 y la URSS se disolvió en 1991."},
-  {"id":527,"asignatura":"historia","tema":"Geografía","eje_tematico":"Geografía","subtema":"Geografía física de Chile","dificultad":"baja","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Cuáles son las principales unidades de relieve de Chile de oeste a este?","alternativas":["Pampa, cordillera, altiplano","Planicie litoral, Cordillera de la Costa, Valle Central, Cordillera de los Andes","Desierto, Valle, Bosque, Estepa","Costa, Meseta, Sierra, Llano"],"respuesta_correcta":"Planicie litoral, Cordillera de la Costa, Valle Central, Cordillera de los Andes","explicacion":"De oeste a este, Chile presenta cuatro unidades de relieve: 1) Planicie litoral (franja costera), 2) Cordillera de la Costa, 3) Depresión Intermedia o Valle Central, y 4) Cordillera de los Andes."},
-  {"id":528,"asignatura":"historia","tema":"Geografía","eje_tematico":"Geografía","subtema":"Climas de Chile","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Por qué el desierto de Atacama es uno de los más secos del mundo?","alternativas":["Por las altas temperaturas permanentes","Por la combinación de la Cordillera de los Andes, la Corriente de Humboldt y el anticiclón del Pacífico","Por la ausencia de ríos en la zona","Por los fuertes vientos del sur"],"respuesta_correcta":"Por la combinación de la Cordillera de los Andes, la Corriente de Humboldt y el anticiclón del Pacífico","explicacion":"La aridez del Atacama se debe a varios factores: la Cordillera de los Andes bloquea las lluvias del Atlántico, la Corriente de Humboldt enfría el aire y reduce la evaporación, y el anticiclón del Pacífico inhibe las precipitaciones."},
-  {"id":529,"asignatura":"historia","tema":"Geografía","eje_tematico":"Geografía","subtema":"Demografía","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué es la transición demográfica?","alternativas":["El traslado masivo de población del campo a la ciudad","El proceso de cambio de altas tasas de natalidad y mortalidad a tasas bajas en ambas","El envejecimiento exclusivo de la población","La disminución de la población por guerras o pandemias"],"respuesta_correcta":"El proceso de cambio de altas tasas de natalidad y mortalidad a tasas bajas en ambas","explicacion":"La transición demográfica describe el proceso por el cual los países pasan de una fase con alta natalidad y alta mortalidad, a una con baja natalidad y baja mortalidad, vinculado al desarrollo económico y social."},
-  {"id":530,"asignatura":"historia","tema":"Geografía","eje_tematico":"Geografía","subtema":"Urbanización","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué porcentaje aproximado de la población chilena vive en zonas urbanas actualmente?","alternativas":["50%","65%","80%","88%"],"respuesta_correcta":"88%","explicacion":"Chile es uno de los países más urbanizados de América Latina: aproximadamente el 88% de su población vive en ciudades. Santiago concentra cerca del 40% de la población nacional."},
-  {"id":531,"asignatura":"historia","tema":"Geografía","eje_tematico":"Geografía","subtema":"Recursos naturales","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué porcentaje del cobre mundial produce aproximadamente Chile?","alternativas":["10%","27%","40%","55%"],"respuesta_correcta":"27%","explicacion":"Chile es el mayor productor de cobre del mundo, aportando aproximadamente el 27% de la producción mundial. CODELCO, empresa estatal, es la mayor productora de cobre del planeta."},
-  {"id":532,"asignatura":"historia","tema":"Geografía","eje_tematico":"Geografía","subtema":"Medioambiente","dificultad":"alta","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué es la desertificación y qué la causa principalmente?","alternativas":["La creación artificial de desiertos para agricultura","El proceso de degradación de tierras áridas por factores naturales y humanos como la sobreexplotación","La extensión natural de los desiertos por cambio de órbita terrestre","Un fenómeno exclusivo de África"],"respuesta_correcta":"El proceso de degradación de tierras áridas por factores naturales y humanos como la sobreexplotación","explicacion":"La desertificación es la degradación de tierras en zonas áridas, semiáridas y subhúmedas, causada por variaciones climáticas y actividades humanas como la deforestación, el sobrepastoreo y la agricultura intensiva."},
-  {"id":533,"asignatura":"historia","tema":"Geografía","eje_tematico":"Geografía","subtema":"Globalización económica","dificultad":"alta","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué son los Tratados de Libre Comercio (TLC)?","alternativas":["Acuerdos para regular la migración entre países","Acuerdos entre países para eliminar o reducir aranceles y barreras comerciales","Tratados de defensa militar conjunta","Acuerdos para compartir tecnología nuclear"],"respuesta_correcta":"Acuerdos entre países para eliminar o reducir aranceles y barreras comerciales","explicacion":"Los TLC son acuerdos comerciales entre dos o más países que eliminan o reducen los aranceles y otras barreras al comercio, facilitando el intercambio de bienes y servicios. Chile tiene TLC con más de 60 países."},
-  {"id":534,"asignatura":"historia","tema":"Formación Ciudadana","eje_tematico":"Formación Ciudadana","subtema":"Democracia","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Cuáles son los principios fundamentales de la democracia representativa?","alternativas":["Gobierno de un partido único con elecciones periódicas","Soberanía popular, separación de poderes, respeto a derechos fundamentales y Estado de Derecho","Gobierno de los más sabios elegidos por méritos","Decisiones tomadas por unanimidad de toda la ciudadanía"],"respuesta_correcta":"Soberanía popular, separación de poderes, respeto a derechos fundamentales y Estado de Derecho","explicacion":"La democracia representativa se sustenta en: la soberanía reside en el pueblo, división de poderes (ejecutivo, legislativo, judicial), respeto a los derechos fundamentales de las personas y subordinación de todos al Estado de Derecho."},
-  {"id":535,"asignatura":"historia","tema":"Formación Ciudadana","eje_tematico":"Formación Ciudadana","subtema":"Ciudadanía","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿A qué edad se adquiere la ciudadanía en Chile y qué derechos otorga?","alternativas":["A los 16 años: derecho a trabajar","A los 18 años: derecho a votar, ser elegido y ejercer cargos públicos","A los 21 años: derecho a votar en elecciones presidenciales","A los 18 años: solo derecho a votar en plebiscitos"],"respuesta_correcta":"A los 18 años: derecho a votar, ser elegido y ejercer cargos públicos","explicacion":"En Chile, la ciudadanía se adquiere a los 18 años. Los ciudadanos tienen derecho a sufragio (votar), a ser elegidos para cargos de representación popular y a ejercer funciones públicas."},
-  {"id":536,"asignatura":"historia","tema":"Formación Ciudadana","eje_tematico":"Formación Ciudadana","subtema":"Derechos Humanos","dificultad":"alta","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Cuáles son las características fundamentales de los Derechos Humanos?","alternativas":["Son otorgados por el Estado y pueden ser revocados","Son universales, inalienables, indivisibles e interdependientes","Solo aplican a ciudadanos de países democráticos","Son solo derechos civiles y políticos"],"respuesta_correcta":"Son universales, inalienables, indivisibles e interdependientes","explicacion":"Los DDHH son: universales (para todos los seres humanos), inalienables (no se pueden quitar), indivisibles (todos son igual de importantes) e interdependientes (están relacionados entre sí). Son anteriores y superiores al Estado."},
-  {"id":537,"asignatura":"historia","tema":"Formación Ciudadana","eje_tematico":"Formación Ciudadana","subtema":"Estado y Gobierno","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué diferencia hay entre Estado y Gobierno?","alternativas":["Son lo mismo, solo términos distintos","El Estado es permanente y tiene territorio, población y soberanía; el Gobierno es quien ejerce el poder en un período determinado","El Estado solo existe en democracias","El Gobierno es superior al Estado"],"respuesta_correcta":"El Estado es permanente y tiene territorio, población y soberanía; el Gobierno es quien ejerce el poder en un período determinado","explicacion":"El Estado es la organización política permanente de una nación (territorio, población, soberanía). El Gobierno es el conjunto de personas e instituciones que ejercen el poder del Estado en un período determinado. Los gobiernos cambian; el Estado permanece."},
-  {"id":538,"asignatura":"historia","tema":"Formación Ciudadana","eje_tematico":"Formación Ciudadana","subtema":"Participación ciudadana","dificultad":"media","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Cuáles son formas de participación ciudadana además del voto?","alternativas":["Solo existe el voto como mecanismo válido","Organizaciones sociales, consultas ciudadanas, plebiscitos, iniciativas populares de ley y movilizaciones","Solo las establecidas en la Constitución","Las que autorice el gobierno de turno"],"respuesta_correcta":"Organizaciones sociales, consultas ciudadanas, plebiscitos, iniciativas populares de ley y movilizaciones","explicacion":"La participación ciudadana va más allá del voto: incluye organizaciones sociales y comunitarias, plebiscitos y consultas, iniciativa popular de ley, movilizaciones y protestas, partidos políticos y medios de comunicación."},
-  {"id":539,"asignatura":"historia","tema":"Formación Ciudadana","eje_tematico":"Formación Ciudadana","subtema":"Medios de comunicación","dificultad":"alta","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Qué es la libertad de expresión y cuáles son sus límites?","alternativas":["Es un derecho absoluto sin ningún límite","Es el derecho a expresar ideas y opiniones libremente, con límites como el no incitar al odio ni atentar contra la honra ajena","Es solo el derecho a la prensa escrita","Es exclusiva para periodistas profesionales"],"respuesta_correcta":"Es el derecho a expresar ideas y opiniones libremente, con límites como el no incitar al odio ni atentar contra la honra ajena","explicacion":"La libertad de expresión es un derecho fundamental en democracia, pero no es absoluta. Tiene límites: no puede usarse para incitar al odio, a la violencia, difamar a personas, o vulnerar derechos de terceros."},
-  {"id":540,"asignatura":"historia","tema":"Formación Ciudadana","eje_tematico":"Formación Ciudadana","subtema":"Desafíos del siglo XXI","dificultad":"alta","tipo":"seleccion_multiple","anio":2024,"pregunta":"¿Cuál es el principal desafío que plantea la inteligencia artificial para la democracia y los derechos ciudadanos?","alternativas":["Solo representa una amenaza para el empleo","La desinformación masiva, la vigilancia digital y la concentración del poder en pocas corporaciones tecnológicas","La reducción del acceso a internet","El reemplazo de los políticos por robots"],"respuesta_correcta":"La desinformación masiva, la vigilancia digital y la concentración del poder en pocas corporaciones tecnológicas","explicacion":"La IA plantea desafíos democráticos como: la generación y difusión masiva de desinformación (fake news), la vigilancia y control digital de ciudadanos, la concentración del poder en grandes corporaciones tecnológicas y el sesgo algorítmico en decisiones que afectan derechos."}
+  {
+    "id": 501,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Período Prehispánico",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué pueblo indígena habitaba el norte de Chile antes de la llegada de los españoles y fue conquistado por el Imperio Inca?",
+    "alternativas": [
+      "Mapuche",
+      "Atacameño",
+      "Selknam",
+      "Tehuelche"
+    ],
+    "respuesta_correcta": "Atacameño",
+    "explicacion": "Los atacameños (o kunza) habitaban el norte de Chile y fueron incorporados al Imperio Inca (Tawantinsuyo) antes de la llegada española. Se establecieron principalmente en el desierto de Atacama."
+  },
+  {
+    "id": 502,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Conquista",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Quién fue el conquistador español que fundó Santiago de Chile en 1541?",
+    "alternativas": [
+      "Hernán Cortés",
+      "Diego de Almagro",
+      "Pedro de Valdivia",
+      "Francisco Pizarro"
+    ],
+    "respuesta_correcta": "Pedro de Valdivia",
+    "explicacion": "Pedro de Valdivia fundó la ciudad de Santiago el 12 de febrero de 1541, a orillas del río Mapocho. Es considerado el conquistador y primer gobernador de Chile."
+  },
+  {
+    "id": 503,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Período Colonial",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué fue la encomienda en el período colonial chileno?",
+    "alternativas": [
+      "Una forma de distribución de tierras entre colonos",
+      "La asignación de indígenas a un español para trabajar a cambio de evangelización",
+      "Un tribunal de la Iglesia Católica",
+      "Un sistema de cultivo agrícola introducido por los españoles"
+    ],
+    "respuesta_correcta": "La asignación de indígenas a un español para trabajar a cambio de evangelización",
+    "explicacion": "La encomienda era un sistema por el cual la Corona asignaba indígenas a un encomendero (español) quien debía evangelizarlos y protegerlos. En la práctica fue un sistema de trabajo forzado."
+  },
+  {
+    "id": 504,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Independencia",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿En qué año Chile proclamó su Independencia formal?",
+    "alternativas": [
+      "1810",
+      "1814",
+      "1818",
+      "1825"
+    ],
+    "respuesta_correcta": "1818",
+    "explicacion": "Chile proclamó su Independencia el 12 de febrero de 1818, tras la victoria en la Batalla de Chacabuco (1817). El 1810 fue la Primera Junta Nacional de Gobierno, no la independencia formal."
+  },
+  {
+    "id": 505,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Siglo XIX",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Cuál fue el principal conflicto armado de Chile en el siglo XIX y cuáles países enfrentó?",
+    "alternativas": [
+      "Guerra del Pacífico contra Perú y Bolivia (1879-1884)",
+      "Guerra contra Argentina por la Patagonia",
+      "Guerra Civil de 1891",
+      "Guerra de la Independencia contra España"
+    ],
+    "respuesta_correcta": "Guerra del Pacífico contra Perú y Bolivia (1879-1884)",
+    "explicacion": "La Guerra del Pacífico (1879-1884) enfrentó a Chile contra la alianza de Perú y Bolivia. Chile ganó y obtuvo los territorios de Tarapacá, Antofagasta y Arica, lo que convirtió a Bolivia en un país sin acceso al mar."
+  },
+  {
+    "id": 506,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Crisis Parlamentaria",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué fue la Guerra Civil de 1891 en Chile?",
+    "alternativas": [
+      "Una guerra contra Argentina",
+      "Un enfrentamiento entre el presidente Balmaceda y el Congreso que terminó con el suicidio del presidente",
+      "Una revolución popular obrera",
+      "Un conflicto por el salitre entre mineros y empresas extranjeras"
+    ],
+    "respuesta_correcta": "Un enfrentamiento entre el presidente Balmaceda y el Congreso que terminó con el suicidio del presidente",
+    "explicacion": "La Guerra Civil de 1891 fue un conflicto entre el presidente Balmaceda (que defendía el poder ejecutivo) y el Congreso. Triunfó el bando congresista y Balmaceda se suicidó. Inició el período parlamentario."
+  },
+  {
+    "id": 507,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Cuestión Social",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué fue la 'Cuestión Social' en Chile a principios del siglo XX?",
+    "alternativas": [
+      "Un debate filosófico sobre la identidad nacional",
+      "El conjunto de problemas sociales generados por la industrialización: pobreza, hacinamiento y explotación laboral",
+      "Una reforma constitucional para ampliar el voto",
+      "El debate sobre la separación Iglesia-Estado"
+    ],
+    "respuesta_correcta": "El conjunto de problemas sociales generados por la industrialización: pobreza, hacinamiento y explotación laboral",
+    "explicacion": "La Cuestión Social describía las precarias condiciones de vida y trabajo de los obreros chilenos a comienzos del siglo XX: hacinamiento, trabajo infantil, jornadas extenuantes, sin protección laboral. Dio origen al movimiento obrero organizado."
+  },
+  {
+    "id": 508,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Siglo XX",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué fue la matanza de la Escuela Santa María de Iquique (1907)?",
+    "alternativas": [
+      "Una batalla de la Guerra del Pacífico",
+      "La represión violenta del Estado contra obreros salitreros en huelga",
+      "Un incendio accidental en una escuela",
+      "Un terremoto que destruyó Iquique"
+    ],
+    "respuesta_correcta": "La represión violenta del Estado contra obreros salitreros en huelga",
+    "explicacion": "El 21 de diciembre de 1907, el Ejército abrió fuego contra miles de obreros salitreros y sus familias refugiados en la Escuela Santa María de Iquique. Fue una de las mayores masacres de trabajadores en la historia de Chile."
+  },
+  {
+    "id": 509,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Constitución 1925",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Cuál fue la relevancia de la Constitución de 1925 para Chile?",
+    "alternativas": [
+      "Estableció el parlamentarismo como sistema de gobierno",
+      "Separó la Iglesia del Estado y fortaleció el poder ejecutivo presidencial",
+      "Creó el Congreso Nacional por primera vez",
+      "Otorgó el voto a las mujeres"
+    ],
+    "respuesta_correcta": "Separó la Iglesia del Estado y fortaleció el poder ejecutivo presidencial",
+    "explicacion": "La Constitución de 1925, impulsada por Arturo Alessandri Palma, separó formalmente la Iglesia del Estado, restableció el presidencialismo (fin al parlamentarismo) y estableció derechos sociales."
+  },
+  {
+    "id": 510,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Gobierno de Allende",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Cuál fue el principal proyecto económico del gobierno de Salvador Allende (1970-1973)?",
+    "alternativas": [
+      "La privatización de empresas estatales",
+      "La chilenización del cobre",
+      "La vía chilena al socialismo, con nacionalización del cobre y reformas estructurales",
+      "La firma de tratados de libre comercio con EE.UU."
+    ],
+    "respuesta_correcta": "La vía chilena al socialismo, con nacionalización del cobre y reformas estructurales",
+    "explicacion": "Allende impulsó la 'vía chilena al socialismo': la nacionalización total del cobre (aprobada por unanimidad en el Congreso), profundización de la reforma agraria y estatización de la banca, por medios democráticos."
+  },
+  {
+    "id": 511,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Dictadura Militar",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué ocurrió el 11 de septiembre de 1973 en Chile?",
+    "alternativas": [
+      "Se aprobó la Constitución de 1980",
+      "Las Fuerzas Armadas derrocaron al presidente Allende mediante un golpe de Estado",
+      "Murió el general Pinochet",
+      "Se realizó el plebiscito que terminó con la dictadura"
+    ],
+    "respuesta_correcta": "Las Fuerzas Armadas derrocaron al presidente Allende mediante un golpe de Estado",
+    "explicacion": "El 11 de septiembre de 1973, las Fuerzas Armadas encabezadas por el general Pinochet dieron un golpe de Estado que derrocó al gobierno democrático de Allende. El presidente murió durante el bombardeo al Palacio de La Moneda."
+  },
+  {
+    "id": 512,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Transición democrática",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué fue el Plebiscito de 1988 en Chile?",
+    "alternativas": [
+      "Una elección presidencial",
+      "Una votación para aprobar o rechazar la continuidad de Pinochet en el poder",
+      "Un referéndum sobre una nueva constitución",
+      "Una consulta sobre la pena de muerte"
+    ],
+    "respuesta_correcta": "Una votación para aprobar o rechazar la continuidad de Pinochet en el poder",
+    "explicacion": "El plebiscito del 5 de octubre de 1988 preguntó si Pinochet debía continuar 8 años más en el poder. El 'No' ganó con el 56% de los votos, lo que inició la transición a la democracia."
+  },
+  {
+    "id": 513,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Chile contemporáneo",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué fue el proceso constituyente iniciado en Chile en 2020?",
+    "alternativas": [
+      "Una reforma del sistema electoral",
+      "El proceso para redactar una nueva Constitución a partir del estallido social de 2019",
+      "La creación de nuevas regiones administrativas",
+      "Una reforma al sistema de pensiones"
+    ],
+    "respuesta_correcta": "El proceso para redactar una nueva Constitución a partir del estallido social de 2019",
+    "explicacion": "Tras el estallido social de octubre de 2019, se acordó un proceso constituyente. En el plebiscito de octubre 2020, el 78% votó por 'Apruebo' una nueva constitución. La propuesta redactada fue rechazada en septiembre de 2022."
+  },
+  {
+    "id": 514,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Edad Antigua",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Cuál fue el aporte principal de la civilización griega a la cultura occidental?",
+    "alternativas": [
+      "La invención de la escritura cuneiforme",
+      "La democracia, la filosofía y el pensamiento racional",
+      "El monoteísmo y las leyes religiosas",
+      "La arquitectura de pirámides"
+    ],
+    "respuesta_correcta": "La democracia, la filosofía y el pensamiento racional",
+    "explicacion": "Grecia antigua aportó la democracia (Atenas), la filosofía (Sócrates, Platón, Aristóteles), la ciencia racional, la literatura (Homero) y el arte, bases fundamentales de la civilización occidental."
+  },
+  {
+    "id": 515,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Imperio Romano",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Cuál fue una contribución duradera del Imperio Romano a la civilización occidental?",
+    "alternativas": [
+      "La invención de la imprenta",
+      "El derecho romano, base de los sistemas legales modernos",
+      "La Revolución Industrial",
+      "El sistema feudal medieval"
+    ],
+    "respuesta_correcta": "El derecho romano, base de los sistemas legales modernos",
+    "explicacion": "El Derecho Romano (corpus juris civilis) es la base de los sistemas legales de la mayoría de los países occidentales. Roma también aportó la arquitectura, la ingeniería, el latín (origen del español) y el concepto de ciudadanía."
+  },
+  {
+    "id": 516,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Edad Media",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué fue el feudalismo en la Edad Media?",
+    "alternativas": [
+      "Un sistema de comercio libre entre ciudades",
+      "Un sistema político-económico basado en vínculos de vasallaje y propiedad de la tierra",
+      "Una forma de gobierno democrático en Europa",
+      "Un sistema de esclavitud romano"
+    ],
+    "respuesta_correcta": "Un sistema político-económico basado en vínculos de vasallaje y propiedad de la tierra",
+    "explicacion": "El feudalismo fue el sistema social, político y económico predominante en Europa medieval (siglos IX-XV), basado en relaciones de dependencia entre señores feudales y vasallos, con la tierra como base de la economía."
+  },
+  {
+    "id": 517,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Expansión europea",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué motivaciones principales impulsaron los viajes de exploración europeos del siglo XV?",
+    "alternativas": [
+      "Solo la curiosidad científica",
+      "Búsqueda de rutas comerciales a Asia, riquezas y evangelización",
+      "El deseo de escapar de guerras europeas",
+      "La búsqueda de conocimientos astronómicos"
+    ],
+    "respuesta_correcta": "Búsqueda de rutas comerciales a Asia, riquezas y evangelización",
+    "explicacion": "Las tres motivaciones principales fueron: comerciales (rutas a las Indias para el comercio de especias), económicas (oro y riquezas) y religiosas (evangelización). Esta tríada se resume en 'las 3 G': Gloria, Dios y Gold."
+  },
+  {
+    "id": 518,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Revolución Francesa",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Cuáles son los tres principios de la Revolución Francesa que influenciaron al mundo?",
+    "alternativas": [
+      "Fe, esperanza y caridad",
+      "Libertad, igualdad y fraternidad",
+      "Nación, Estado e Iglesia",
+      "Pueblo, rey y nobleza"
+    ],
+    "respuesta_correcta": "Libertad, igualdad y fraternidad",
+    "explicacion": "'Liberté, égalité, fraternité' fue el lema de la Revolución Francesa (1789) y se convirtió en el fundamento ideológico de los sistemas democráticos modernos, inspirando independencias y reformas en todo el mundo."
+  },
+  {
+    "id": 519,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Imperialismo",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Cuál fue la principal consecuencia del imperialismo europeo del siglo XIX para los pueblos colonizados?",
+    "alternativas": [
+      "El desarrollo económico igualitario",
+      "La explotación de recursos, imposición cultural y desestructuración de sociedades locales",
+      "La instauración de democracias participativas",
+      "La mejora del nivel de vida de toda la población"
+    ],
+    "respuesta_correcta": "La explotación de recursos, imposición cultural y desestructuración de sociedades locales",
+    "explicacion": "El imperialismo del siglo XIX implicó la dominación política, la explotación económica de materias primas, la imposición del idioma y cultura europeos, y la desestructuración de las sociedades y economías locales de África, Asia y Oceanía."
+  },
+  {
+    "id": 520,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Primera Guerra Mundial",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Cuál fue el detonante inmediato de la Primera Guerra Mundial?",
+    "alternativas": [
+      "La invasión alemana de Francia",
+      "El asesinato del archiduque Francisco Fernando en Sarajevo",
+      "El hundimiento del Titanic",
+      "La crisis económica de 1913"
+    ],
+    "respuesta_correcta": "El asesinato del archiduque Francisco Fernando en Sarajevo",
+    "explicacion": "El 28 de junio de 1914, el heredero al trono austro-húngaro, Francisco Fernando, fue asesinado en Sarajevo. Esto activó el sistema de alianzas y desencadenó la Primera Guerra Mundial."
+  },
+  {
+    "id": 521,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Revolución Rusa",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué estableció el régimen soviético tras la Revolución Rusa de 1917?",
+    "alternativas": [
+      "Una monarquía constitucional",
+      "Un sistema de partido único basado en el marxismo-leninismo con economía planificada",
+      "Una democracia parlamentaria liberal",
+      "Un sistema feudal modernizado"
+    ],
+    "respuesta_correcta": "Un sistema de partido único basado en el marxismo-leninismo con economía planificada",
+    "explicacion": "La Revolución Bolchevique de octubre de 1917 estableció el primer Estado comunista, la Unión Soviética (URSS), con partido único (Partido Comunista), economía planificada centralmente y supresión de la propiedad privada."
+  },
+  {
+    "id": 522,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Totalitarismos",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué característica común tenían el fascismo italiano y el nazismo alemán?",
+    "alternativas": [
+      "Eran regímenes democráticos",
+      "Eran partidos socialistas moderados",
+      "Eran regímenes totalitarios, nacionalistas y antidemocráticos",
+      "Propugnaban la economía libre de mercado"
+    ],
+    "respuesta_correcta": "Eran regímenes totalitarios, nacionalistas y antidemocráticos",
+    "explicacion": "Tanto el fascismo de Mussolini como el nazismo de Hitler fueron regímenes totalitarios: control total del Estado, partido único, culto al líder, nacionalismo extremo, supresión de libertades y uso del terror."
+  },
+  {
+    "id": 523,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Segunda Guerra Mundial",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué fue el Plan Marshall y cuál era su objetivo?",
+    "alternativas": [
+      "Un plan militar para invadir la URSS",
+      "Un plan económico de EE.UU. para reconstruir Europa occidental tras la Segunda Guerra Mundial",
+      "Un tratado de paz entre los países beligerantes",
+      "Un acuerdo nuclear entre las potencias"
+    ],
+    "respuesta_correcta": "Un plan económico de EE.UU. para reconstruir Europa occidental tras la Segunda Guerra Mundial",
+    "explicacion": "El Plan Marshall (1948) fue un programa de ayuda económica estadounidense para la reconstrucción de Europa occidental. Tenía también el objetivo estratégico de evitar que los países empobrecidos cayeran bajo la influencia soviética."
+  },
+  {
+    "id": 524,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "ONU",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Por qué fue creada la ONU en 1945?",
+    "alternativas": [
+      "Para regular el comercio internacional exclusivamente",
+      "Para mantener la paz y seguridad internacional tras los horrores de la Segunda Guerra Mundial",
+      "Para coordinar la economía mundial",
+      "Para supervisar las elecciones en los países"
+    ],
+    "respuesta_correcta": "Para mantener la paz y seguridad internacional tras los horrores de la Segunda Guerra Mundial",
+    "explicacion": "La Organización de las Naciones Unidas fue fundada en 1945 con el objetivo principal de mantener la paz y seguridad internacional, promover los derechos humanos y facilitar la cooperación entre naciones."
+  },
+  {
+    "id": 525,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Guerra Fría",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Por qué la Guerra Fría se denomina 'fría'?",
+    "alternativas": [
+      "Porque ocurrió en países con clima frío",
+      "Porque no hubo confrontación militar directa entre EE.UU. y la URSS",
+      "Porque duró poco tiempo",
+      "Porque fue un conflicto económico sin consecuencias políticas"
+    ],
+    "respuesta_correcta": "Porque no hubo confrontación militar directa entre EE.UU. y la URSS",
+    "explicacion": "La Guerra Fría (1947-1991) fue un enfrentamiento ideológico, político y tecnológico entre EE.UU. y la URSS. Se llama 'fría' porque ambas potencias nunca se enfrentaron militarmente de forma directa, aunque sí en conflictos indirectos (Corea, Vietnam, Cuba)."
+  },
+  {
+    "id": 526,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Caída del Muro de Berlín",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué simbolizó la caída del Muro de Berlín en 1989?",
+    "alternativas": [
+      "El inicio de la Guerra Fría",
+      "El fin del bloque soviético y la reunificación alemana",
+      "El inicio de la Segunda Guerra Mundial",
+      "La independencia de Alemania Oriental"
+    ],
+    "respuesta_correcta": "El fin del bloque soviético y la reunificación alemana",
+    "explicacion": "La caída del Muro de Berlín el 9 de noviembre de 1989 simbolizó el colapso del comunismo en Europa del Este y marcó el fin de la Guerra Fría. Alemania se reunificó en 1990 y la URSS se disolvió en 1991."
+  },
+  {
+    "id": 527,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Geografía física de Chile",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Cuáles son las principales unidades de relieve de Chile de oeste a este?",
+    "alternativas": [
+      "Pampa, cordillera, altiplano",
+      "Planicie litoral, Cordillera de la Costa, Valle Central, Cordillera de los Andes",
+      "Desierto, Valle, Bosque, Estepa",
+      "Costa, Meseta, Sierra, Llano"
+    ],
+    "respuesta_correcta": "Planicie litoral, Cordillera de la Costa, Valle Central, Cordillera de los Andes",
+    "explicacion": "De oeste a este, Chile presenta cuatro unidades de relieve: 1) Planicie litoral (franja costera), 2) Cordillera de la Costa, 3) Depresión Intermedia o Valle Central, y 4) Cordillera de los Andes."
+  },
+  {
+    "id": 528,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Climas de Chile",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Por qué el desierto de Atacama es uno de los más secos del mundo?",
+    "alternativas": [
+      "Por las altas temperaturas permanentes",
+      "Por la combinación de la Cordillera de los Andes, la Corriente de Humboldt y el anticiclón del Pacífico",
+      "Por la ausencia de ríos en la zona",
+      "Por los fuertes vientos del sur"
+    ],
+    "respuesta_correcta": "Por la combinación de la Cordillera de los Andes, la Corriente de Humboldt y el anticiclón del Pacífico",
+    "explicacion": "La aridez del Atacama se debe a varios factores: la Cordillera de los Andes bloquea las lluvias del Atlántico, la Corriente de Humboldt enfría el aire y reduce la evaporación, y el anticiclón del Pacífico inhibe las precipitaciones."
+  },
+  {
+    "id": 529,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Demografía",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué es la transición demográfica?",
+    "alternativas": [
+      "El traslado masivo de población del campo a la ciudad",
+      "El proceso de cambio de altas tasas de natalidad y mortalidad a tasas bajas en ambas",
+      "El envejecimiento exclusivo de la población",
+      "La disminución de la población por guerras o pandemias"
+    ],
+    "respuesta_correcta": "El proceso de cambio de altas tasas de natalidad y mortalidad a tasas bajas en ambas",
+    "explicacion": "La transición demográfica describe el proceso por el cual los países pasan de una fase con alta natalidad y alta mortalidad, a una con baja natalidad y baja mortalidad, vinculado al desarrollo económico y social."
+  },
+  {
+    "id": 530,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Urbanización",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué porcentaje aproximado de la población chilena vive en zonas urbanas actualmente?",
+    "alternativas": [
+      "50%",
+      "65%",
+      "80%",
+      "88%"
+    ],
+    "respuesta_correcta": "88%",
+    "explicacion": "Chile es uno de los países más urbanizados de América Latina: aproximadamente el 88% de su población vive en ciudades. Santiago concentra cerca del 40% de la población nacional."
+  },
+  {
+    "id": 531,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Recursos naturales",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué porcentaje del cobre mundial produce aproximadamente Chile?",
+    "alternativas": [
+      "10%",
+      "27%",
+      "40%",
+      "55%"
+    ],
+    "respuesta_correcta": "27%",
+    "explicacion": "Chile es el mayor productor de cobre del mundo, aportando aproximadamente el 27% de la producción mundial. CODELCO, empresa estatal, es la mayor productora de cobre del planeta."
+  },
+  {
+    "id": 532,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Medioambiente",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué es la desertificación y qué la causa principalmente?",
+    "alternativas": [
+      "La creación artificial de desiertos para agricultura",
+      "El proceso de degradación de tierras áridas por factores naturales y humanos como la sobreexplotación",
+      "La extensión natural de los desiertos por cambio de órbita terrestre",
+      "Un fenómeno exclusivo de África"
+    ],
+    "respuesta_correcta": "El proceso de degradación de tierras áridas por factores naturales y humanos como la sobreexplotación",
+    "explicacion": "La desertificación es la degradación de tierras en zonas áridas, semiáridas y subhúmedas, causada por variaciones climáticas y actividades humanas como la deforestación, el sobrepastoreo y la agricultura intensiva."
+  },
+  {
+    "id": 533,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Globalización económica",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué son los Tratados de Libre Comercio (TLC)?",
+    "alternativas": [
+      "Acuerdos para regular la migración entre países",
+      "Acuerdos entre países para eliminar o reducir aranceles y barreras comerciales",
+      "Tratados de defensa militar conjunta",
+      "Acuerdos para compartir tecnología nuclear"
+    ],
+    "respuesta_correcta": "Acuerdos entre países para eliminar o reducir aranceles y barreras comerciales",
+    "explicacion": "Los TLC son acuerdos comerciales entre dos o más países que eliminan o reducen los aranceles y otras barreras al comercio, facilitando el intercambio de bienes y servicios. Chile tiene TLC con más de 60 países."
+  },
+  {
+    "id": 534,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Democracia",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Cuáles son los principios fundamentales de la democracia representativa?",
+    "alternativas": [
+      "Gobierno de un partido único con elecciones periódicas",
+      "Soberanía popular, separación de poderes, respeto a derechos fundamentales y Estado de Derecho",
+      "Gobierno de los más sabios elegidos por méritos",
+      "Decisiones tomadas por unanimidad de toda la ciudadanía"
+    ],
+    "respuesta_correcta": "Soberanía popular, separación de poderes, respeto a derechos fundamentales y Estado de Derecho",
+    "explicacion": "La democracia representativa se sustenta en: la soberanía reside en el pueblo, división de poderes (ejecutivo, legislativo, judicial), respeto a los derechos fundamentales de las personas y subordinación de todos al Estado de Derecho."
+  },
+  {
+    "id": 535,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Ciudadanía",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿A qué edad se adquiere la ciudadanía en Chile y qué derechos otorga?",
+    "alternativas": [
+      "A los 16 años: derecho a trabajar",
+      "A los 18 años: derecho a votar, ser elegido y ejercer cargos públicos",
+      "A los 21 años: derecho a votar en elecciones presidenciales",
+      "A los 18 años: solo derecho a votar en plebiscitos"
+    ],
+    "respuesta_correcta": "A los 18 años: derecho a votar, ser elegido y ejercer cargos públicos",
+    "explicacion": "En Chile, la ciudadanía se adquiere a los 18 años. Los ciudadanos tienen derecho a sufragio (votar), a ser elegidos para cargos de representación popular y a ejercer funciones públicas."
+  },
+  {
+    "id": 536,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Derechos Humanos",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Cuáles son las características fundamentales de los Derechos Humanos?",
+    "alternativas": [
+      "Son otorgados por el Estado y pueden ser revocados",
+      "Son universales, inalienables, indivisibles e interdependientes",
+      "Solo aplican a ciudadanos de países democráticos",
+      "Son solo derechos civiles y políticos"
+    ],
+    "respuesta_correcta": "Son universales, inalienables, indivisibles e interdependientes",
+    "explicacion": "Los DDHH son: universales (para todos los seres humanos), inalienables (no se pueden quitar), indivisibles (todos son igual de importantes) e interdependientes (están relacionados entre sí). Son anteriores y superiores al Estado."
+  },
+  {
+    "id": 537,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Estado y Gobierno",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué diferencia hay entre Estado y Gobierno?",
+    "alternativas": [
+      "Son lo mismo, solo términos distintos",
+      "El Estado es permanente y tiene territorio, población y soberanía; el Gobierno es quien ejerce el poder en un período determinado",
+      "El Estado solo existe en democracias",
+      "El Gobierno es superior al Estado"
+    ],
+    "respuesta_correcta": "El Estado es permanente y tiene territorio, población y soberanía; el Gobierno es quien ejerce el poder en un período determinado",
+    "explicacion": "El Estado es la organización política permanente de una nación (territorio, población, soberanía). El Gobierno es el conjunto de personas e instituciones que ejercen el poder del Estado en un período determinado. Los gobiernos cambian; el Estado permanece."
+  },
+  {
+    "id": 538,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Participación ciudadana",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Cuáles son formas de participación ciudadana además del voto?",
+    "alternativas": [
+      "Solo existe el voto como mecanismo válido",
+      "Organizaciones sociales, consultas ciudadanas, plebiscitos, iniciativas populares de ley y movilizaciones",
+      "Solo las establecidas en la Constitución",
+      "Las que autorice el gobierno de turno"
+    ],
+    "respuesta_correcta": "Organizaciones sociales, consultas ciudadanas, plebiscitos, iniciativas populares de ley y movilizaciones",
+    "explicacion": "La participación ciudadana va más allá del voto: incluye organizaciones sociales y comunitarias, plebiscitos y consultas, iniciativa popular de ley, movilizaciones y protestas, partidos políticos y medios de comunicación."
+  },
+  {
+    "id": 539,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Medios de comunicación",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Qué es la libertad de expresión y cuáles son sus límites?",
+    "alternativas": [
+      "Es un derecho absoluto sin ningún límite",
+      "Es el derecho a expresar ideas y opiniones libremente, con límites como el no incitar al odio ni atentar contra la honra ajena",
+      "Es solo el derecho a la prensa escrita",
+      "Es exclusiva para periodistas profesionales"
+    ],
+    "respuesta_correcta": "Es el derecho a expresar ideas y opiniones libremente, con límites como el no incitar al odio ni atentar contra la honra ajena",
+    "explicacion": "La libertad de expresión es un derecho fundamental en democracia, pero no es absoluta. Tiene límites: no puede usarse para incitar al odio, a la violencia, difamar a personas, o vulnerar derechos de terceros."
+  },
+  {
+    "id": 540,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Desafíos del siglo XXI",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2024,
+    "pregunta": "¿Cuál es el principal desafío que plantea la inteligencia artificial para la democracia y los derechos ciudadanos?",
+    "alternativas": [
+      "Solo representa una amenaza para el empleo",
+      "La desinformación masiva, la vigilancia digital y la concentración del poder en pocas corporaciones tecnológicas",
+      "La reducción del acceso a internet",
+      "El reemplazo de los políticos por robots"
+    ],
+    "respuesta_correcta": "La desinformación masiva, la vigilancia digital y la concentración del poder en pocas corporaciones tecnológicas",
+    "explicacion": "La IA plantea desafíos democráticos como: la generación y difusión masiva de desinformación (fake news), la vigilancia y control digital de ciudadanos, la concentración del poder en grandes corporaciones tecnológicas y el sesgo algorítmico en decisiones que afectan derechos."
+  },
+  {
+    "id": 461,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Período Colonial",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuántos años duró aproximadamente la dominación española en Chile?",
+    "alternativas": [
+      "100 años",
+      "200 años",
+      "300 años",
+      "400 años"
+    ],
+    "respuesta_correcta": "300 años",
+    "explicacion": "La dominación española en Chile duró aproximadamente 300 años, desde la llegada de Pedro de Valdivia en 1541 hasta la Independencia en 1818."
+  },
+  {
+    "id": 462,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Independencia",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Qué fue la Patria Vieja en Chile?",
+    "alternativas": [
+      "El período colonial español",
+      "El primer intento de autogobierno criollo (1810-1814)",
+      "El gobierno de O'Higgins",
+      "La época del salitre"
+    ],
+    "respuesta_correcta": "El primer intento de autogobierno criollo (1810-1814)",
+    "explicacion": "La Patria Vieja (1810-1814) fue el primer período de autogobierno en Chile, que terminó con la Reconquista española tras la Batalla de Rancagua (1814)."
+  },
+  {
+    "id": 463,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Siglo XIX",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Qué fue el Portales? ¿Qué modelo de Estado impulsó?",
+    "alternativas": [
+      "Un empresario que impulsó el federalismo",
+      "Un político que impulsó un Estado autoritario y centralizado",
+      "Un militar que lideró la Guerra del Pacífico",
+      "Un educador que fundó la Universidad de Chile"
+    ],
+    "respuesta_correcta": "Un político que impulsó un Estado autoritario y centralizado",
+    "explicacion": "Diego Portales fue el principal artífice del Estado chileno del siglo XIX. Impulsó un modelo autoritario, centralizado y con fuerte poder ejecutivo, que se plasmó en la Constitución de 1833."
+  },
+  {
+    "id": 464,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Siglo XX",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Qué fue el Frente Popular en Chile (1938)?",
+    "alternativas": [
+      "Una alianza militar",
+      "Una coalición de partidos de centroizquierda que ganó las elecciones",
+      "Un movimiento de extrema derecha",
+      "Una huelga general de trabajadores"
+    ],
+    "respuesta_correcta": "Una coalición de partidos de centroizquierda que ganó las elecciones",
+    "explicacion": "El Frente Popular fue una coalición de partidos (Radical, Socialista, Comunista) que llevó a Pedro Aguirre Cerda a la presidencia en 1938, iniciando el período de los gobiernos radicales."
+  },
+  {
+    "id": 465,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Economía",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Qué fue la CORFO y cuándo fue creada?",
+    "alternativas": [
+      "Empresa minera del cobre, 1960",
+      "Corporación de Fomento de la Producción, 1939",
+      "Empresa de ferrocarriles, 1900",
+      "Empresa eléctrica estatal, 1945"
+    ],
+    "respuesta_correcta": "Corporación de Fomento de la Producción, 1939",
+    "explicacion": "La CORFO fue creada en 1939 durante el gobierno de Aguirre Cerda para impulsar el desarrollo industrial de Chile mediante la inversión estatal en sectores estratégicos."
+  },
+  {
+    "id": 466,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Dictadura Militar",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Qué fue la DINA en Chile?",
+    "alternativas": [
+      "Un partido político de la dictadura",
+      "La policía secreta de la dictadura de Pinochet",
+      "Un organismo de derechos humanos",
+      "La dirección del Ejército"
+    ],
+    "respuesta_correcta": "La policía secreta de la dictadura de Pinochet",
+    "explicacion": "La DINA (Dirección de Inteligencia Nacional) fue el organismo de represión política de la dictadura de Pinochet, responsable de numerosas violaciones a los derechos humanos."
+  },
+  {
+    "id": 467,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Democracia actual",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Quién fue el primer presidente de Chile tras el retorno a la democracia?",
+    "alternativas": [
+      "Eduardo Frei Ruiz-Tagle",
+      "Ricardo Lagos",
+      "Patricio Aylwin",
+      "Michelle Bachelet"
+    ],
+    "respuesta_correcta": "Patricio Aylwin",
+    "explicacion": "Patricio Aylwin fue elegido presidente en diciembre de 1989 y asumió el 11 de marzo de 1990, siendo el primer presidente democrático tras la dictadura de Pinochet."
+  },
+  {
+    "id": 468,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Movimientos sociales",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Qué desencadenó el estallido social de octubre de 2019 en Chile?",
+    "alternativas": [
+      "Una crisis económica internacional",
+      "El alza del pasaje del metro de Santiago",
+      "Un terremoto de gran magnitud",
+      "Una huelga general de profesores"
+    ],
+    "respuesta_correcta": "El alza del pasaje del metro de Santiago",
+    "explicacion": "El estallido social comenzó el 18 de octubre de 2019 con evasiones masivas en el metro de Santiago por el alza de tarifas. Rápidamente se transformó en un movimiento social masivo con demandas de mayor igualdad y cambio constitucional."
+  },
+  {
+    "id": 469,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Pueblos originarios",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Qué fue la llamada 'Pacificación de la Araucanía'?",
+    "alternativas": [
+      "Un proceso de paz entre mapuches y españoles",
+      "La ocupación militar del territorio mapuche por el Estado chileno en el siglo XIX",
+      "Un tratado de paz entre Chile y Argentina",
+      "La integración pacífica de los pueblos del norte"
+    ],
+    "respuesta_correcta": "La ocupación militar del territorio mapuche por el Estado chileno en el siglo XIX",
+    "explicacion": "La 'Pacificación de la Araucanía' (1861-1883) fue la campaña militar del Estado chileno para ocupar el territorio mapuche, desplazando a sus habitantes y reduciendo sus tierras."
+  },
+  {
+    "id": 470,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Constituciones",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿En qué año fue aprobada la Constitución actualmente vigente en Chile?",
+    "alternativas": [
+      "1925",
+      "1973",
+      "1980",
+      "2005"
+    ],
+    "respuesta_correcta": "1980",
+    "explicacion": "La Constitución de 1980 fue promulgada durante la dictadura de Pinochet y sigue siendo la Constitución vigente, aunque con importantes reformas realizadas en 2005 y otros años."
+  },
+  {
+    "id": 471,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Renacimiento",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuál fue el aporte principal del Renacimiento a la cultura occidental?",
+    "alternativas": [
+      "El fortalecimiento de la autoridad papal",
+      "El retorno al teocentrismo medieval",
+      "El humanismo y la valoración del ser humano como centro",
+      "La abolición del comercio con Asia"
+    ],
+    "respuesta_correcta": "El humanismo y la valoración del ser humano como centro",
+    "explicacion": "El Renacimiento (siglos XIV-XVI) puso al ser humano en el centro del pensamiento (humanismo), recuperando la cultura grecolatina e impulsando el arte, la ciencia y la filosofía."
+  },
+  {
+    "id": 472,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Reforma Protestante",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Quién inició la Reforma Protestante en 1517?",
+    "alternativas": [
+      "Juan Calvino",
+      "Enrique VIII",
+      "Martín Lutero",
+      "Erasmo de Rotterdam"
+    ],
+    "respuesta_correcta": "Martín Lutero",
+    "explicacion": "Martín Lutero inició la Reforma Protestante en 1517 cuando publicó sus '95 Tesis' criticando las indulgencias de la Iglesia Católica, dando origen al protestantismo."
+  },
+  {
+    "id": 473,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Revolución Industrial",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál fue una consecuencia social de la Revolución Industrial?",
+    "alternativas": [
+      "La desaparición del campesinado",
+      "El surgimiento del proletariado urbano",
+      "La eliminación de las desigualdades sociales",
+      "El retorno al feudalismo"
+    ],
+    "respuesta_correcta": "El surgimiento del proletariado urbano",
+    "explicacion": "La Revolución Industrial creó una nueva clase social: el proletariado, trabajadores asalariados que vivían en condiciones precarias en las ciudades industriales."
+  },
+  {
+    "id": 474,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Primera Guerra Mundial",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Qué fue la Triple Entente en la Primera Guerra Mundial?",
+    "alternativas": [
+      "Alemania, Austria-Hungría e Italia",
+      "Francia, Rusia y Gran Bretaña",
+      "EE.UU., Francia y Gran Bretaña",
+      "Alemania, Austria-Hungría y el Imperio Otomano"
+    ],
+    "respuesta_correcta": "Francia, Rusia y Gran Bretaña",
+    "explicacion": "La Triple Entente estaba formada por Francia, Rusia y Gran Bretaña. Se enfrentaron a la Triple Alianza (Alemania, Austria-Hungría e Italia, aunque Italia luego cambió de bando)."
+  },
+  {
+    "id": 475,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Entreguerras",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuál fue la principal consecuencia del Crack de 1929?",
+    "alternativas": [
+      "El inicio de la Segunda Guerra Mundial",
+      "La Gran Depresión económica mundial",
+      "El ascenso del comunismo en EE.UU.",
+      "La creación de la ONU"
+    ],
+    "respuesta_correcta": "La Gran Depresión económica mundial",
+    "explicacion": "El Crack de la Bolsa de Nueva York en 1929 desencadenó la Gran Depresión, una crisis económica mundial sin precedentes que causó desempleo masivo y miseria en todo el mundo."
+  },
+  {
+    "id": 476,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Segunda Guerra Mundial",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Qué fue el Holocausto?",
+    "alternativas": [
+      "Una batalla naval de la Segunda Guerra Mundial",
+      "El exterminio sistemático de judíos y otros grupos por el régimen nazi",
+      "El bombardeo de Hiroshima y Nagasaki",
+      "La invasión alemana de Polonia"
+    ],
+    "respuesta_correcta": "El exterminio sistemático de judíos y otros grupos por el régimen nazi",
+    "explicacion": "El Holocausto fue el genocidio sistemático de aproximadamente 6 millones de judíos y millones de personas de otros grupos (gitanos, discapacitados, etc.) perpetrado por la Alemania nazi."
+  },
+  {
+    "id": 477,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Guerra Fría",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Qué fue la Crisis de los Misiles de Cuba (1962)?",
+    "alternativas": [
+      "Una invasión estadounidense a Cuba",
+      "El enfrentamiento nuclear entre EE.UU. y la URSS por misiles soviéticos en Cuba",
+      "La revolución cubana de Fidel Castro",
+      "El bloqueo económico de EE.UU. a Cuba"
+    ],
+    "respuesta_correcta": "El enfrentamiento nuclear entre EE.UU. y la URSS por misiles soviéticos en Cuba",
+    "explicacion": "En 1962, EE.UU. descubrió que la URSS instalaba misiles nucleares en Cuba. El enfrentamiento diplomático llevó al mundo al borde de una guerra nuclear, resolviéndose con el retiro de los misiles."
+  },
+  {
+    "id": 478,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Descolonización",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿En qué continente ocurrió principalmente el proceso de descolonización tras la Segunda Guerra Mundial?",
+    "alternativas": [
+      "América",
+      "Europa",
+      "África y Asia",
+      "Oceanía"
+    ],
+    "respuesta_correcta": "África y Asia",
+    "explicacion": "Tras la Segunda Guerra Mundial, los países de África y Asia lograron su independencia de las potencias coloniales europeas, en un proceso de descolonización que se extendió desde los años 40 hasta los 70."
+  },
+  {
+    "id": 479,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Globalización",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Qué organización fue creada en 1995 para regular el comercio internacional?",
+    "alternativas": [
+      "ONU",
+      "FMI",
+      "OMC",
+      "OCDE"
+    ],
+    "respuesta_correcta": "OMC",
+    "explicacion": "La Organización Mundial del Comercio (OMC) fue creada en 1995, reemplazando al GATT, para regular el comercio internacional y resolver disputas comerciales entre países."
+  },
+  {
+    "id": 480,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Siglo XXI",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Qué impacto tuvieron los atentados del 11 de septiembre de 2001 en el mundo?",
+    "alternativas": [
+      "Provocaron solo cambios en la política interna de EE.UU.",
+      "Dieron inicio a guerras en Afganistán e Irak y redefinieron la seguridad global",
+      "Generaron un acuerdo de paz en Oriente Medio",
+      "Causaron la creación de la Unión Europea"
+    ],
+    "respuesta_correcta": "Dieron inicio a guerras en Afganistán e Irak y redefinieron la seguridad global",
+    "explicacion": "Los atentados del 11-S de 2001 llevaron a EE.UU. a declarar la 'Guerra contra el Terror', invadiendo Afganistán (2001) e Irak (2003), y transformando radicalmente las políticas de seguridad global."
+  },
+  {
+    "id": 481,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Geografía física",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuál es el continente más grande del mundo?",
+    "alternativas": [
+      "América",
+      "África",
+      "Asia",
+      "Europa"
+    ],
+    "respuesta_correcta": "Asia",
+    "explicacion": "Asia es el continente más grande del mundo con aproximadamente 44,6 millones de km², representando el 30% de la superficie terrestre total."
+  },
+  {
+    "id": 482,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Geografía de Chile",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Qué zona de Chile tiene clima de estepa fría y abundantes precipitaciones en forma de nieve?",
+    "alternativas": [
+      "Norte Grande",
+      "Zona Central",
+      "Zona Austral",
+      "Norte Chico"
+    ],
+    "respuesta_correcta": "Zona Austral",
+    "explicacion": "La zona Austral de Chile (regiones de Aysén y Magallanes) tiene clima de estepa fría con precipitaciones en forma de nieve, vientos fuertes y bajas temperaturas durante todo el año."
+  },
+  {
+    "id": 483,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Recursos naturales",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Qué es el litio y por qué es importante estratégicamente para Chile?",
+    "alternativas": [
+      "Un mineral de construcción sin valor estratégico",
+      "Un mineral clave para baterías eléctricas del que Chile tiene grandes reservas",
+      "Un combustible fósil que reemplaza al petróleo",
+      "Un mineral para fabricar acero"
+    ],
+    "respuesta_correcta": "Un mineral clave para baterías eléctricas del que Chile tiene grandes reservas",
+    "explicacion": "El litio es un mineral esencial para fabricar baterías de autos eléctricos y dispositivos electrónicos. Chile tiene las mayores reservas del mundo en el Salar de Atacama, lo que le da gran importancia estratégica."
+  },
+  {
+    "id": 484,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Geografía humana",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Qué es la tasa de mortalidad infantil?",
+    "alternativas": [
+      "El total de muertes en un año",
+      "Muertes de niños menores de 1 año por cada 1.000 nacidos vivos",
+      "El promedio de edad al morir",
+      "El porcentaje de enfermedades infantiles"
+    ],
+    "respuesta_correcta": "Muertes de niños menores de 1 año por cada 1.000 nacidos vivos",
+    "explicacion": "La tasa de mortalidad infantil mide las muertes de niños menores de 1 año por cada 1.000 nacidos vivos. Es un indicador del nivel de desarrollo y calidad de los servicios de salud de un país."
+  },
+  {
+    "id": 485,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Medio ambiente",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Qué es el Acuerdo de París (2015)?",
+    "alternativas": [
+      "Un tratado de libre comercio entre Europa y EE.UU.",
+      "Un acuerdo internacional para limitar el calentamiento global",
+      "Un acuerdo de paz en Medio Oriente",
+      "Un tratado nuclear entre potencias"
+    ],
+    "respuesta_correcta": "Un acuerdo internacional para limitar el calentamiento global",
+    "explicacion": "El Acuerdo de París (2015) es un tratado internacional firmado por casi todos los países del mundo que busca limitar el aumento de temperatura global a menos de 2°C respecto a niveles preindustriales."
+  },
+  {
+    "id": 486,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Geografía económica",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Qué mide el Índice de Desarrollo Humano (IDH)?",
+    "alternativas": [
+      "Solo el ingreso per cápita",
+      "Salud, educación e ingreso de la población",
+      "La riqueza total de un país",
+      "El nivel de contaminación ambiental"
+    ],
+    "respuesta_correcta": "Salud, educación e ingreso de la población",
+    "explicacion": "El IDH, creado por el PNUD, combina tres dimensiones: esperanza de vida (salud), años de escolaridad (educación) e ingreso per cápita. Es una medida más completa del desarrollo que el PIB solo."
+  },
+  {
+    "id": 487,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Tipos de mapas",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Qué tipo de mapa muestra la distribución de la población?",
+    "alternativas": [
+      "Mapa físico",
+      "Mapa político",
+      "Mapa demográfico",
+      "Mapa topográfico"
+    ],
+    "respuesta_correcta": "Mapa demográfico",
+    "explicacion": "Los mapas demográficos representan datos sobre la población humana: densidad, distribución, crecimiento, entre otros. Los mapas físicos muestran el relieve y los políticos las fronteras."
+  },
+  {
+    "id": 488,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Globalización",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuál es una consecuencia negativa de la globalización para los países en desarrollo?",
+    "alternativas": [
+      "Mayor acceso a tecnología",
+      "Pérdida de identidad cultural y dependencia económica",
+      "Aumento del comercio internacional",
+      "Mejora en los derechos humanos"
+    ],
+    "respuesta_correcta": "Pérdida de identidad cultural y dependencia económica",
+    "explicacion": "Una consecuencia negativa de la globalización es la homogenización cultural (pérdida de identidades locales) y la dependencia económica de los países en desarrollo respecto a las potencias globales."
+  },
+  {
+    "id": 489,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Derechos Humanos",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuáles son los derechos de primera generación?",
+    "alternativas": [
+      "Derechos económicos y sociales",
+      "Derechos civiles y políticos",
+      "Derechos colectivos y ambientales",
+      "Derechos culturales y educativos"
+    ],
+    "respuesta_correcta": "Derechos civiles y políticos",
+    "explicacion": "Los derechos de primera generación son los derechos civiles y políticos (libertad de expresión, voto, vida, etc.). Los de segunda generación son económicos, sociales y culturales. Los de tercera son colectivos."
+  },
+  {
+    "id": 490,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Democracia",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Qué es el sufragio universal?",
+    "alternativas": [
+      "El voto solo para hombres con propiedades",
+      "El derecho de todos los ciudadanos adultos a votar sin distinción",
+      "El voto obligatorio para funcionarios públicos",
+      "El sistema de votación electrónica"
+    ],
+    "respuesta_correcta": "El derecho de todos los ciudadanos adultos a votar sin distinción",
+    "explicacion": "El sufragio universal es el derecho de todos los ciudadanos adultos a participar en las elecciones, sin importar sexo, raza, religión o condición social. En Chile, el sufragio femenino se estableció en 1949."
+  },
+  {
+    "id": 491,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Estado",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Qué es el principio de subsidiariedad del Estado?",
+    "alternativas": [
+      "El Estado interviene en todo",
+      "El Estado actúa solo cuando los particulares no pueden satisfacer una necesidad",
+      "El Estado subvenciona a todas las empresas",
+      "El Estado es subsidiario de la iglesia"
+    ],
+    "respuesta_correcta": "El Estado actúa solo cuando los particulares no pueden satisfacer una necesidad",
+    "explicacion": "El principio de subsidiariedad establece que el Estado debe intervenir solo cuando las personas o grupos intermedios (familia, empresas, sociedad civil) no pueden resolver por sí mismos una necesidad social."
+  },
+  {
+    "id": 492,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Ciudadanía",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Qué es la participación ciudadana?",
+    "alternativas": [
+      "El pago de impuestos al Estado",
+      "La intervención activa de los ciudadanos en asuntos públicos",
+      "El cumplimiento de las leyes",
+      "El servicio militar obligatorio"
+    ],
+    "respuesta_correcta": "La intervención activa de los ciudadanos en asuntos públicos",
+    "explicacion": "La participación ciudadana es el conjunto de acciones mediante las cuales los ciudadanos intervienen en la vida pública para influir en las decisiones que afectan su comunidad."
+  },
+  {
+    "id": 493,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Sistemas políticos",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuál es la diferencia entre democracia directa y representativa?",
+    "alternativas": [
+      "No hay diferencia",
+      "En la directa los ciudadanos deciden; en la representativa eligen a quienes deciden",
+      "En la representativa todos votan cada semana",
+      "La directa solo existe en dictaduras"
+    ],
+    "respuesta_correcta": "En la directa los ciudadanos deciden; en la representativa eligen a quienes deciden",
+    "explicacion": "En la democracia directa los ciudadanos participan directamente en las decisiones (como en la antigua Atenas). En la representativa eligen a representantes para que tomen las decisiones en su nombre."
+  },
+  {
+    "id": 494,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Derechos y deberes",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Qué establece el principio de presunción de inocencia?",
+    "alternativas": [
+      "Toda persona es culpable hasta que se demuestre lo contrario",
+      "Toda persona es inocente hasta que se pruebe su culpabilidad",
+      "El juez puede presumir la culpabilidad del acusado",
+      "Solo los ciudadanos tienen derecho a este principio"
+    ],
+    "respuesta_correcta": "Toda persona es inocente hasta que se pruebe su culpabilidad",
+    "explicacion": "La presunción de inocencia es un principio fundamental del Estado de Derecho: ninguna persona puede ser tratada como culpable antes de que una sentencia judicial firme así lo establezca."
+  },
+  {
+    "id": 495,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Instituciones",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuál es la función del Defensor del Pueblo (Ombudsman)?",
+    "alternativas": [
+      "Defender al Estado ante los ciudadanos",
+      "Defender los derechos de los ciudadanos ante abusos de la administración pública",
+      "Representar al gobierno en el extranjero",
+      "Controlar las finanzas del Estado"
+    ],
+    "respuesta_correcta": "Defender los derechos de los ciudadanos ante abusos de la administración pública",
+    "explicacion": "El Defensor del Pueblo o Defensor Ciudadano es una institución que protege los derechos de las personas frente a posibles abusos o irregularidades cometidos por la administración pública."
+  },
+  {
+    "id": 496,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Economía siglo XX",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Qué fue la nacionalización del cobre en Chile (1971)?",
+    "alternativas": [
+      "La venta del cobre a empresas extranjeras",
+      "El traspaso de las minas de cobre al Estado chileno durante el gobierno de Allende",
+      "La privatización de CODELCO",
+      "La creación de una empresa mixta con EE.UU."
+    ],
+    "respuesta_correcta": "El traspaso de las minas de cobre al Estado chileno durante el gobierno de Allende",
+    "explicacion": "El 11 de julio de 1971, el Congreso chileno aprobó por unanimidad la nacionalización del cobre, transfiriendo al Estado las grandes minas controladas por empresas norteamericanas. Fue llamado el 'sueldo de Chile'."
+  },
+  {
+    "id": 497,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Civilizaciones antiguas",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál fue el aporte más importante de la civilización griega a la política occidental?",
+    "alternativas": [
+      "La invención del alfabeto",
+      "La creación de la democracia en Atenas",
+      "El desarrollo del comercio marítimo",
+      "La construcción del Coliseo"
+    ],
+    "respuesta_correcta": "La creación de la democracia en Atenas",
+    "explicacion": "La democracia ateniense (siglo V a.C.) fue el primer sistema de gobierno donde los ciudadanos (varones libres) participaban directamente en las decisiones políticas, sentando las bases de la democracia occidental."
+  },
+  {
+    "id": 498,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Cambio climático",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuál es la principal causa del cambio climático actual?",
+    "alternativas": [
+      "Las erupciones volcánicas naturales",
+      "La emisión de gases de efecto invernadero por actividades humanas",
+      "Los ciclos solares",
+      "Los movimientos de placas tectónicas"
+    ],
+    "respuesta_correcta": "La emisión de gases de efecto invernadero por actividades humanas",
+    "explicacion": "El cambio climático actual es causado principalmente por la quema de combustibles fósiles, la deforestación y otras actividades humanas que liberan gases de efecto invernadero (CO₂, metano) a la atmósfera."
+  },
+  {
+    "id": 499,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Globalización y ciudadanía",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Qué es la ciudadanía global?",
+    "alternativas": [
+      "La nacionalidad de varios países al mismo tiempo",
+      "La conciencia de pertenencia a la humanidad y responsabilidad con problemas globales",
+      "El derecho a votar en cualquier país",
+      "La eliminación de las fronteras nacionales"
+    ],
+    "respuesta_correcta": "La conciencia de pertenencia a la humanidad y responsabilidad con problemas globales",
+    "explicacion": "La ciudadanía global implica reconocerse como parte de la humanidad y asumir responsabilidad ante problemas que trascienden las fronteras nacionales: cambio climático, pobreza, derechos humanos, etc."
+  },
+  {
+    "id": 500,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Identidad nacional",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Qué factores forman la identidad nacional chilena?",
+    "alternativas": [
+      "Solo la herencia española",
+      "Solo la herencia indígena",
+      "La mezcla de herencias indígena, española y otros aportes migratorios",
+      "La religión católica exclusivamente"
+    ],
+    "respuesta_correcta": "La mezcla de herencias indígena, española y otros aportes migratorios",
+    "explicacion": "La identidad chilena es el resultado de la mezcla (mestizaje) de la cultura indígena (principalmente mapuche), la herencia española colonial y los aportes de distintas oleadas migratorias (alemanes, croatas, árabes, etc.)."
+  },
+  {
+    "id": 546,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Período prehispánico",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuál era el pueblo originario más numeroso e influyente del actual territorio chileno antes de la llegada española?",
+    "alternativas": [
+      "Aymara",
+      "Atacameño",
+      "Mapuche",
+      "Selknam"
+    ],
+    "respuesta_correcta": "Mapuche",
+    "explicacion": "El pueblo mapuche era el más numeroso del territorio y el único que resistió exitosamente la conquista española y luego al Estado chileno por siglos. Habitaban desde el río Biobío hasta la Araucanía."
+  },
+  {
+    "id": 547,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Guerra del Pacífico",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuál fue el resultado principal para Chile de la Guerra del Pacífico (1879-1884)?",
+    "alternativas": [
+      "Chile perdió territorios en el norte",
+      "Chile incorporó territorios ricos en salitre y cobre (Antofagasta, Tarapacá, Arica y Parinacota)",
+      "Chile y Bolivia firmaron una alianza permanente",
+      "Perú se convirtió en aliado de Chile"
+    ],
+    "respuesta_correcta": "Chile incorporó territorios ricos en salitre y cobre (Antofagasta, Tarapacá, Arica y Parinacota)",
+    "explicacion": "Tras la victoria en la Guerra del Pacífico, Chile anexó territorios del sur de Perú (Tarapacá, Arica) y la región boliviana de Antofagasta, que contenían grandes riquezas de salitre y cobre, transformando la economía chilena."
+  },
+  {
+    "id": 548,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Cuestión social",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Qué fue la 'Cuestión Social' en Chile a comienzos del siglo XX?",
+    "alternativas": [
+      "Un debate sobre la separación de la Iglesia y el Estado",
+      "El conjunto de problemas laborales, sanitarios y habitacionales de la clase obrera",
+      "La crisis económica de 1929",
+      "El conflicto entre conservadores y liberales"
+    ],
+    "respuesta_correcta": "El conjunto de problemas laborales, sanitarios y habitacionales de la clase obrera",
+    "explicacion": "La Cuestión Social fue el conjunto de problemas que afectaban a la clase trabajadora chilena: bajos salarios, jornadas extensas, trabajo infantil, falta de vivienda digna y precarias condiciones sanitarias, producto de la industrialización y el auge salitrero."
+  },
+  {
+    "id": 549,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Gobierno de Allende",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Qué fue la Unidad Popular y quién la lideró?",
+    "alternativas": [
+      "Una alianza de derecha liderada por Frei Montalva",
+      "Una coalición de centroizquierda liderada por Salvador Allende que ganó las elecciones en 1970",
+      "Un movimiento militar liderado por Pinochet",
+      "Un partido político fundado en los años 80"
+    ],
+    "respuesta_correcta": "Una coalición de centroizquierda liderada por Salvador Allende que ganó las elecciones en 1970",
+    "explicacion": "La Unidad Popular fue una coalición de partidos de izquierda (Socialista, Comunista, Radical, entre otros) que llevó a Salvador Allende a la presidencia en 1970, primer gobierno socialista elegido democráticamente en América Latina."
+  },
+  {
+    "id": 550,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Revolución Francesa",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuál fue el lema de la Revolución Francesa?",
+    "alternativas": [
+      "Dios, Patria y Rey",
+      "Trabajo, Familia y Patria",
+      "Libertad, Igualdad y Fraternidad",
+      "Unión, Disciplina y Trabajo"
+    ],
+    "respuesta_correcta": "Libertad, Igualdad y Fraternidad",
+    "explicacion": "El lema de la Revolución Francesa (1789) fue 'Liberté, Égalité, Fraternité' (Libertad, Igualdad y Fraternidad), que se convirtió en símbolo del pensamiento ilustrado y democrático moderno."
+  },
+  {
+    "id": 551,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Imperialismo",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál fue la principal motivación del imperialismo europeo del siglo XIX?",
+    "alternativas": [
+      "Expandir la democracia en el mundo",
+      "Obtener materias primas, mercados y mano de obra barata",
+      "Establecer alianzas militares",
+      "Difundir el socialismo"
+    ],
+    "respuesta_correcta": "Obtener materias primas, mercados y mano de obra barata",
+    "explicacion": "El imperialismo del siglo XIX fue impulsado principalmente por razones económicas: las potencias industriales europeas necesitaban materias primas para sus industrias, mercados para vender sus productos y mano de obra barata."
+  },
+  {
+    "id": 552,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Revolución Rusa",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Qué fue la Revolución Rusa de 1917?",
+    "alternativas": [
+      "Una revolución liberal burguesa apoyada por el Zar",
+      "El derrocamiento del Zar Nicolás II y la posterior toma del poder por los bolcheviques liderados por Lenin",
+      "Una revolución campesina sin consecuencias internacionales",
+      "Una revolución democrática que estableció un sistema parlamentario"
+    ],
+    "respuesta_correcta": "El derrocamiento del Zar Nicolás II y la posterior toma del poder por los bolcheviques liderados por Lenin",
+    "explicacion": "En 1917 ocurrieron dos revoluciones rusas. La de febrero derrocó al Zar. La de octubre fue liderada por los bolcheviques de Lenin, que instauraron el primer Estado socialista del mundo, la URSS."
+  },
+  {
+    "id": 553,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "ONU y orden mundial",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál es la principal función de la ONU?",
+    "alternativas": [
+      "Promover el libre comercio entre países",
+      "Mantener la paz y seguridad internacional y fomentar la cooperación entre naciones",
+      "Regular los mercados financieros globales",
+      "Administrar los ejércitos de los países miembros"
+    ],
+    "respuesta_correcta": "Mantener la paz y seguridad internacional y fomentar la cooperación entre naciones",
+    "explicacion": "La Organización de las Naciones Unidas (ONU), fundada en 1945, tiene como propósito principal mantener la paz y seguridad internacional, promover los derechos humanos y fomentar el desarrollo y la cooperación entre países."
+  },
+  {
+    "id": 554,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Geografía de Chile",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Cuál es el desierto más árido del mundo y dónde se ubica en Chile?",
+    "alternativas": [
+      "El Sahara, en la zona norte",
+      "El desierto de Atacama, en el norte de Chile",
+      "El desierto de Gobi, en la zona central",
+      "La Patagonia, en el extremo sur"
+    ],
+    "respuesta_correcta": "El desierto de Atacama, en el norte de Chile",
+    "explicacion": "El desierto de Atacama, ubicado en el norte de Chile, es considerado el desierto no polar más árido del mundo. En algunas zonas nunca ha llovido en la historia registrada."
+  },
+  {
+    "id": 555,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Geografía humana",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Qué es la urbanización y cuál es la tendencia mundial?",
+    "alternativas": [
+      "El proceso de abandono de las ciudades; la tendencia es hacia lo rural",
+      "El proceso de concentración de población en ciudades; la tendencia mundial es creciente",
+      "El desarrollo agrícola en zonas rurales",
+      "La creación de nuevas ciudades en zonas deshabitadas"
+    ],
+    "respuesta_correcta": "El proceso de concentración de población en ciudades; la tendencia mundial es creciente",
+    "explicacion": "La urbanización es el proceso por el que la población se concentra en áreas urbanas. A nivel mundial, más del 55% de la población vive en ciudades y se estima que llegará al 68% en 2050."
+  },
+  {
+    "id": 556,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Geografía física",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Qué es la deriva continental?",
+    "alternativas": [
+      "El movimiento de los océanos",
+      "El movimiento lento de las placas tectónicas sobre el manto terrestre",
+      "La formación de nuevas montañas por erosión",
+      "El desplazamiento de masas de agua por los vientos"
+    ],
+    "respuesta_correcta": "El movimiento lento de las placas tectónicas sobre el manto terrestre",
+    "explicacion": "La deriva continental es el movimiento lento pero continuo de las placas tectónicas. Este proceso explica la distribución de los continentes, la formación de montañas, terremotos y volcanes."
+  },
+  {
+    "id": 557,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Recursos hídricos",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Qué porcentaje del agua de la Tierra es agua dulce disponible para consumo humano?",
+    "alternativas": [
+      "70%",
+      "30%",
+      "3%",
+      "Menos del 1%"
+    ],
+    "respuesta_correcta": "Menos del 1%",
+    "explicacion": "Aunque el 71% de la Tierra está cubierta de agua, el 97% es salada. Del 3% dulce, la mayor parte está en glaciares y aguas subterráneas de difícil acceso. Menos del 1% del agua total es accesible para uso humano."
+  },
+  {
+    "id": 558,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Poder judicial",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuál es la función del poder judicial en un Estado democrático?",
+    "alternativas": [
+      "Crear las leyes",
+      "Ejecutar las políticas públicas",
+      "Interpretar y aplicar las leyes resolviendo conflictos jurídicos",
+      "Representar al país en el exterior"
+    ],
+    "respuesta_correcta": "Interpretar y aplicar las leyes resolviendo conflictos jurídicos",
+    "explicacion": "El poder judicial tiene como función interpretar y aplicar las leyes, resolviendo conflictos entre personas, entre personas y el Estado, y velando por el respeto a los derechos constitucionales."
+  },
+  {
+    "id": 559,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Medios de comunicación",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Por qué se llama a la prensa el 'cuarto poder' del Estado?",
+    "alternativas": [
+      "Porque es controlada por el gobierno",
+      "Porque tiene capacidad de influir en la opinión pública y fiscalizar a los otros poderes",
+      "Porque tiene más poder que el ejecutivo",
+      "Porque está financiada por el Estado"
+    ],
+    "respuesta_correcta": "Porque tiene capacidad de influir en la opinión pública y fiscalizar a los otros poderes",
+    "explicacion": "Se denomina 'cuarto poder' porque los medios de comunicación libres e independientes tienen la capacidad de influir en la opinión pública, denunciar abusos y fiscalizar el actuar de los poderes del Estado."
+  },
+  {
+    "id": 560,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Colonización de América",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Qué fue la Conquista de América y cuáles fueron sus consecuencias para los pueblos originarios?",
+    "alternativas": [
+      "Un proceso de intercambio cultural pacífico",
+      "La llegada y dominio europeo que causó el colapso demográfico y cultural de los pueblos originarios",
+      "Un proceso de modernización tecnológica",
+      "La llegada de inmigrantes europeos en busca de tierras"
+    ],
+    "respuesta_correcta": "La llegada y dominio europeo que causó el colapso demográfico y cultural de los pueblos originarios",
+    "explicacion": "La conquista europea de América (siglo XV-XVII) causó el colapso demográfico (enfermedades, guerras, trabajo forzado) y cultural de los pueblos originarios. Se estima que la población indígena cayó entre el 50 y el 90% en el primer siglo de conquista."
+  },
+  {
+    "id": 561,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Desarrollo sostenible",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Qué es el desarrollo sostenible según la definición del Informe Brundtland (1987)?",
+    "alternativas": [
+      "El crecimiento económico sin límites",
+      "El desarrollo que satisface las necesidades del presente sin comprometer las de las generaciones futuras",
+      "El uso máximo de los recursos naturales",
+      "El desarrollo solo en países ricos"
+    ],
+    "respuesta_correcta": "El desarrollo que satisface las necesidades del presente sin comprometer las de las generaciones futuras",
+    "explicacion": "El Informe Brundtland (1987) definió el desarrollo sostenible como aquel que satisface las necesidades del presente sin comprometer la capacidad de las generaciones futuras para satisfacer sus propias necesidades."
+  },
+  {
+    "id": 562,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Discriminación",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Qué es la discriminación y por qué es contraria a los derechos humanos?",
+    "alternativas": [
+      "Es dar trato diferente según las capacidades de cada persona; es justa",
+      "Es el trato desigual e injusto basado en características como raza, género u origen; viola la dignidad humana",
+      "Es una práctica necesaria para la convivencia social",
+      "Es solo relevante en contextos educativos"
+    ],
+    "respuesta_correcta": "Es el trato desigual e injusto basado en características como raza, género u origen; viola la dignidad humana",
+    "explicacion": "La discriminación es el trato desigual e injustificado que una persona recibe por características como raza, género, religión u origen social. Viola el principio de igualdad y dignidad humana reconocidos en los derechos humanos."
+  },
+  {
+    "id": 563,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Derechos Humanos",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿En qué año se proclamó la Declaración Universal de los Derechos Humanos y quién la aprobó?",
+    "alternativas": [
+      "1945, por la ONU",
+      "1948, por la Asamblea General de la ONU",
+      "1950, por la Unión Europea",
+      "1968, por el Consejo de Seguridad de la ONU"
+    ],
+    "respuesta_correcta": "1948, por la Asamblea General de la ONU",
+    "explicacion": "La Declaración Universal de los Derechos Humanos fue adoptada por la Asamblea General de la ONU el 10 de diciembre de 1948, como respuesta a los horrores de la Segunda Guerra Mundial y el Holocausto."
+  },
+  {
+    "id": 564,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Fenómenos naturales",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Por qué Chile es uno de los países más sísmicos del mundo?",
+    "alternativas": [
+      "Por su altitud en la cordillera de los Andes",
+      "Por la subducción de la placa de Nazca bajo la placa Sudamericana",
+      "Por las corrientes oceánicas del Pacífico",
+      "Por las erupciones volcánicas frecuentes"
+    ],
+    "respuesta_correcta": "Por la subducción de la placa de Nazca bajo la placa Sudamericana",
+    "explicacion": "Chile está ubicado sobre el límite entre la placa de Nazca y la placa Sudamericana. La subducción de la placa oceánica genera intensa actividad sísmica y volcánica. El mayor terremoto registrado en la historia ocurrió en Valdivia en 1960."
+  },
+  {
+    "id": 565,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Transparencia",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Qué es la Ley de Transparencia en Chile?",
+    "alternativas": [
+      "Una ley que prohíbe la corrupción en el sector privado",
+      "Una ley que obliga a los órganos del Estado a publicar información de su funcionamiento y permite solicitar información pública",
+      "Una ley sobre medios de comunicación",
+      "Una ley electoral que regula el financiamiento de campañas"
+    ],
+    "respuesta_correcta": "Una ley que obliga a los órganos del Estado a publicar información de su funcionamiento y permite solicitar información pública",
+    "explicacion": "La Ley de Transparencia (Ley 20.285, 2008) obliga a los órganos del Estado a publicar activamente información sobre su funcionamiento (transparencia activa) y permite a cualquier persona solicitar documentos públicos (transparencia pasiva)."
+  },
+  {
+    "id": 566,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Economía exportadora",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuál es actualmente el principal producto de exportación de Chile?",
+    "alternativas": [
+      "Trigo y cereales",
+      "Salitre",
+      "Cobre",
+      "Celulosa y madera"
+    ],
+    "respuesta_correcta": "Cobre",
+    "explicacion": "Chile es el mayor productor y exportador de cobre del mundo. El cobre representa aproximadamente el 50% del valor total de las exportaciones chilenas, siendo el principal sustento de la economía nacional."
+  },
+  {
+    "id": 567,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Constitución",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Qué es el Estado de Derecho?",
+    "alternativas": [
+      "Un Estado donde el gobernante tiene poder absoluto",
+      "Un sistema donde tanto ciudadanos como gobernantes están sujetos a la ley y a la Constitución",
+      "Un Estado gobernado por jueces",
+      "Un Estado donde las leyes son creadas por el pueblo directamente"
+    ],
+    "respuesta_correcta": "Un sistema donde tanto ciudadanos como gobernantes están sujetos a la ley y a la Constitución",
+    "explicacion": "El Estado de Derecho es el principio por el cual tanto los ciudadanos como las autoridades están sometidos a las leyes y la Constitución, garantizando que nadie está por encima de la ley. Es la base de las democracias modernas."
+  },
+  {
+    "id": 568,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Auge salitrero",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Qué impacto tuvo el auge del salitre en la economía chilena del siglo XIX?",
+    "alternativas": [
+      "Generó pobreza generalizada",
+      "Financió la modernización del Estado y generó gran riqueza, aunque concentrada",
+      "Impulsó la reforma agraria",
+      "Diversificó la economía industrial del país"
+    ],
+    "respuesta_correcta": "Financió la modernización del Estado y generó gran riqueza, aunque concentrada",
+    "explicacion": "El auge salitrero (1880-1930) financió obras públicas, educación y el aparato estatal. Sin embargo, la riqueza estaba concentrada en pocas manos (nacionales y extranjeras) y no se distribuyó equitativamente, agudizando la Cuestión Social."
+  },
+  {
+    "id": 569,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Ilustración",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cuál fue el aporte central de la Ilustración del siglo XVIII al pensamiento político occidental?",
+    "alternativas": [
+      "El fortalecimiento de la monarquía absoluta",
+      "La defensa de los derechos naturales del individuo, la soberanía popular y la separación de poderes",
+      "El predominio de la religión sobre la razón",
+      "La creación del capitalismo industrial"
+    ],
+    "respuesta_correcta": "La defensa de los derechos naturales del individuo, la soberanía popular y la separación de poderes",
+    "explicacion": "La Ilustración (siglo XVIII) defendió la razón, los derechos naturales, la soberanía popular y la separación de poderes (Montesquieu). Estos principios inspiraron las revoluciones americana (1776) y francesa (1789)."
+  },
+  {
+    "id": 570,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Corrientes oceánicas",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Qué efecto tiene la Corriente de Humboldt (o Corriente de Chile-Perú) en el clima del norte de Chile?",
+    "alternativas": [
+      "Genera lluvias abundantes en el desierto",
+      "Enfría el mar y el aire, contribuyendo a la aridez del desierto de Atacama",
+      "Aumenta la temperatura del litoral norte",
+      "Genera tormentas tropicales en la costa"
+    ],
+    "respuesta_correcta": "Enfría el mar y el aire, contribuyendo a la aridez del desierto de Atacama",
+    "explicacion": "La Corriente de Humboldt es una corriente fría del Pacífico sur que fluye hacia el norte por las costas de Chile y Perú. Al enfriar el aire y evitar la formación de nubes de lluvia, contribuye a la extrema aridez del desierto de Atacama."
+  },
+  {
+    "id": 571,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Educación",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuándo se fundó la Universidad de Chile y quién fue su primer rector?",
+    "alternativas": [
+      "1842; Andrés Bello",
+      "1810; Bernardo O'Higgins",
+      "1900; Diego Barros Arana",
+      "1833; Diego Portales"
+    ],
+    "respuesta_correcta": "1842; Andrés Bello",
+    "explicacion": "La Universidad de Chile fue fundada el 17 de septiembre de 1842. Su primer rector fue el humanista venezolano Andrés Bello, quien también redactó el Código Civil chileno."
+  },
+  {
+    "id": 572,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Sociedad civil",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Qué es la sociedad civil?",
+    "alternativas": [
+      "El conjunto de instituciones del Estado",
+      "El sector privado empresarial",
+      "El conjunto de organizaciones autónomas de ciudadanos (ONG, sindicatos, asociaciones) fuera del Estado y del mercado",
+      "Los partidos políticos en el parlamento"
+    ],
+    "respuesta_correcta": "El conjunto de organizaciones autónomas de ciudadanos (ONG, sindicatos, asociaciones) fuera del Estado y del mercado",
+    "explicacion": "La sociedad civil comprende las organizaciones voluntarias de ciudadanos (sindicatos, ONG, fundaciones, colegios profesionales, asociaciones comunitarias) que actúan en el espacio público de manera autónoma del Estado y del mercado."
+  },
+  {
+    "id": 573,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Apartheid",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Qué fue el Apartheid en Sudáfrica?",
+    "alternativas": [
+      "Un movimiento de independencia africana",
+      "Un sistema de segregación racial institucionalizado que discriminaba a la población negra",
+      "Una guerra civil entre tribus",
+      "Una constitución democrática de los años 50"
+    ],
+    "respuesta_correcta": "Un sistema de segregación racial institucionalizado que discriminaba a la población negra",
+    "explicacion": "El Apartheid fue el sistema de segregación racial vigente en Sudáfrica desde 1948 hasta 1994. Separaba legalmente a blancos y negros, negando derechos civiles y políticos a la mayoría negra. Nelson Mandela lideró la lucha por su abolición."
+  },
+  {
+    "id": 574,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Derechos de la mujer",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿En qué año obtuvieron las mujeres chilenas el derecho a votar en elecciones presidenciales?",
+    "alternativas": [
+      "1925",
+      "1934",
+      "1949",
+      "1964"
+    ],
+    "respuesta_correcta": "1949",
+    "explicacion": "Las mujeres chilenas obtuvieron el derecho a voto en elecciones municipales en 1934. En 1949, durante el gobierno de Gabriel González Videla, se promulgó la ley que les otorgó el sufragio en elecciones presidenciales y parlamentarias."
+  },
+  {
+    "id": 575,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Descolonización africana",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Qué fue la 'doctrina Monroe' y cuándo fue formulada?",
+    "alternativas": [
+      "Una doctrina militar europea de 1914",
+      "Una política de EE.UU. (1823) que rechazaba la intervención europea en América",
+      "Un acuerdo de paz entre EE.UU. y México",
+      "Una política económica de libre mercado"
+    ],
+    "respuesta_correcta": "Una política de EE.UU. (1823) que rechazaba la intervención europea en América",
+    "explicacion": "La Doctrina Monroe (1823) fue formulada por el presidente James Monroe y proclamaba que América era para los americanos, oponiéndose a la intervención o recolonización europea en el continente. Sirvió de base para la política exterior de EE.UU. hacia América Latina."
+  },
+  {
+    "id": 576,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Clasificación climática",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Qué tipo de clima predomina en la zona central de Chile (entre los ríos Aconcagua y Biobío)?",
+    "alternativas": [
+      "Desértico",
+      "Mediterráneo",
+      "Templado lluvioso",
+      "Polar"
+    ],
+    "respuesta_correcta": "Mediterráneo",
+    "explicacion": "La zona central de Chile tiene clima mediterráneo, caracterizado por veranos secos y calurosos e inviernos lluviosos y frescos. Es similar al clima de la cuenca mediterránea europea y de California."
+  },
+  {
+    "id": 577,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Pluralismo",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Qué es el pluralismo político?",
+    "alternativas": [
+      "El predominio de un solo partido político",
+      "El reconocimiento y la coexistencia de diversas ideologías, partidos y visiones en la vida democrática",
+      "La prohibición de extremismos",
+      "La alternancia obligatoria en el poder"
+    ],
+    "respuesta_correcta": "El reconocimiento y la coexistencia de diversas ideologías, partidos y visiones en la vida democrática",
+    "explicacion": "El pluralismo político implica aceptar y respetar la diversidad de opiniones, partidos e ideologías como condición necesaria de la democracia. Se opone al totalitarismo y al pensamiento único."
+  },
+  {
+    "id": 578,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Reformas sociales",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Qué fue la Reforma Agraria en Chile y en qué gobierno se profundizó más?",
+    "alternativas": [
+      "La privatización de tierras en el gobierno de Pinochet",
+      "La redistribución de tierras desde los grandes latifundistas hacia los campesinos, que se profundizó en el gobierno de Allende",
+      "La creación de cooperativas agrícolas en el gobierno de Frei",
+      "La modernización tecnológica del campo en los años 90"
+    ],
+    "respuesta_correcta": "La redistribución de tierras desde los grandes latifundistas hacia los campesinos, que se profundizó en el gobierno de Allende",
+    "explicacion": "La Reforma Agraria chilena buscó terminar con el latifundio y distribuir tierras a campesinos. Se inició en el gobierno de Frei Montalva (1964-70) y se profundizó radicalmente bajo Allende (1970-73), expropiando grandes predios."
+  },
+  {
+    "id": 579,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Feudalismo",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Qué era el feudalismo?",
+    "alternativas": [
+      "Un sistema político basado en el comercio",
+      "Un sistema político-económico medieval basado en relaciones de vasallaje y el control de la tierra",
+      "El gobierno de los reyes absolutos",
+      "El dominio de la Iglesia sobre los estados medievales"
+    ],
+    "respuesta_correcta": "Un sistema político-económico medieval basado en relaciones de vasallaje y el control de la tierra",
+    "explicacion": "El feudalismo fue el sistema social y económico de la Europa medieval (siglos IX-XV). Basado en relaciones de vasallaje: el señor feudal otorgaba tierras (feudo) al vasallo a cambio de lealtad militar y servicios."
+  },
+  {
+    "id": 580,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Densidad de población",
+    "dificultad": "baja",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Cómo se calcula la densidad de población?",
+    "alternativas": [
+      "Multiplicando la población por el área",
+      "Dividiendo el área entre la población",
+      "Dividiendo la población entre el área en km²",
+      "Sumando nacimientos y restando muertes"
+    ],
+    "respuesta_correcta": "Dividiendo la población entre el área en km²",
+    "explicacion": "La densidad de población se calcula dividiendo el número de habitantes entre la superficie del territorio en km². Por ejemplo: 10.000 personas en 100 km² = 100 hab/km²."
+  },
+  {
+    "id": 581,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Ética pública",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Qué es el conflicto de interés en el ámbito público?",
+    "alternativas": [
+      "Un desacuerdo entre partidos políticos",
+      "Cuando un funcionario público usa su cargo para beneficiar intereses privados propios o de terceros",
+      "Una disputa entre dos ministerios del Estado",
+      "Un desacuerdo entre el ejecutivo y el legislativo"
+    ],
+    "respuesta_correcta": "Cuando un funcionario público usa su cargo para beneficiar intereses privados propios o de terceros",
+    "explicacion": "El conflicto de interés ocurre cuando los intereses privados de un funcionario interfieren (o pueden interferir) con su deber de actuar en favor del interés público. Es una forma de corrupción y erosiona la confianza en las instituciones."
+  },
+  {
+    "id": 541,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Relaciones exteriores",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuál es el principal punto de conflicto diplomático entre Chile y Bolivia en la actualidad?",
+    "alternativas": [
+      "El control del río Loa",
+      "La demanda boliviana de una salida soberana al mar",
+      "El conflicto por la Antártica",
+      "La disputa por los recursos del Salar de Atacama"
+    ],
+    "respuesta_correcta": "La demanda boliviana de una salida soberana al mar",
+    "explicacion": "Bolivia perdió su acceso al mar tras la Guerra del Pacífico (1879-1884). Desde entonces, la demanda de una salida soberana al Océano Pacífico es el principal punto de conflicto diplomático entre Bolivia y Chile, con causas presentadas ante la Corte Internacional de Justicia."
+  },
+  {
+    "id": 542,
+    "asignatura": "historia",
+    "tema": "Historia Universal",
+    "eje_tematico": "Historia Universal",
+    "subtema": "Posguerra fría",
+    "dificultad": "alta",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Qué caracteriza al orden mundial surgido tras la caída de la URSS en 1991?",
+    "alternativas": [
+      "Un mundo bipolar con dos superpotencias",
+      "Un mundo multipolar con varios centros de poder y hegemonía estadounidense inicial",
+      "Un dominio total de Europa",
+      "El surgimiento de un gobierno mundial único"
+    ],
+    "respuesta_correcta": "Un mundo multipolar con varios centros de poder y hegemonía estadounidense inicial",
+    "explicacion": "Tras el fin de la Guerra Fría, el mundo pasó de la bipolaridad (EE.UU. vs URSS) a un orden inicialmente unipolar (hegemonía de EE.UU.) que fue evolucionando hacia la multipolaridad con el ascenso de China, la UE, Rusia y otros actores."
+  },
+  {
+    "id": 543,
+    "asignatura": "historia",
+    "tema": "Geografía",
+    "eje_tematico": "Geografía",
+    "subtema": "Energías renovables",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2023,
+    "pregunta": "¿Por qué Chile tiene ventajas comparativas para el desarrollo de energías renovables?",
+    "alternativas": [
+      "Por su gran superficie de bosques nativos",
+      "Por la radiación solar del norte, los vientos del sur y los recursos hídricos",
+      "Por sus grandes reservas de carbón",
+      "Por su acceso a tecnología nuclear"
+    ],
+    "respuesta_correcta": "Por la radiación solar del norte, los vientos del sur y los recursos hídricos",
+    "explicacion": "Chile tiene condiciones excepcionales para las renovables: el norte tiene la mayor radiación solar del mundo (desierto de Atacama), el sur tiene fuertes vientos para la eólica, y cuenta con importantes recursos hídricos para la hidroeléctrica."
+  },
+  {
+    "id": 544,
+    "asignatura": "historia",
+    "tema": "Formación Ciudadana",
+    "eje_tematico": "Formación Ciudadana",
+    "subtema": "Poder legislativo",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2022,
+    "pregunta": "¿Cuál es la función principal del Congreso Nacional en Chile?",
+    "alternativas": [
+      "Ejecutar las leyes y gobernar el país",
+      "Crear las leyes, fiscalizar al gobierno y representar a los ciudadanos",
+      "Administrar justicia e interpretar las leyes",
+      "Controlar las finanzas públicas del Estado"
+    ],
+    "respuesta_correcta": "Crear las leyes, fiscalizar al gobierno y representar a los ciudadanos",
+    "explicacion": "El Congreso Nacional de Chile (Cámara de Diputados y Senado) tiene como funciones principales legislar (crear y modificar leyes), fiscalizar los actos del poder ejecutivo y representar los intereses de los ciudadanos."
+  },
+  {
+    "id": 545,
+    "asignatura": "historia",
+    "tema": "Historia de Chile",
+    "eje_tematico": "Historia de Chile",
+    "subtema": "Inmigración en Chile",
+    "dificultad": "media",
+    "tipo": "seleccion_multiple",
+    "anio": 2021,
+    "pregunta": "¿Qué caracteriza el fenómeno migratorio en Chile durante el siglo XXI?",
+    "alternativas": [
+      "El retorno masivo de chilenos del exterior",
+      "Una migración principalmente desde países latinoamericanos, especialmente Venezuela, Perú, Colombia y Haití",
+      "La llegada masiva de europeos como en el siglo XIX",
+      "Una emigración masiva de chilenos hacia Europa"
+    ],
+    "respuesta_correcta": "Una migración principalmente desde países latinoamericanos, especialmente Venezuela, Perú, Colombia y Haití",
+    "explicacion": "Desde los años 2000, Chile se convirtió en país receptor de migrantes. El flujo se intensificó en la segunda mitad de la década de 2010 con la llegada masiva de venezolanos, haitianos, colombianos y peruanos, transformando la composición demográfica y cultural del país."
+  }
 ]
