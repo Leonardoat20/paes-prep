@@ -36,8 +36,9 @@ do $$
 declare
   v_clave text := 'ESCRIBE_AQUI_TU_CLAVE';   -- <-- cámbiala antes de ejecutar
 begin
-  if v_clave = 'ESCRIBE_AQUI_TU_CLAVE' or char_length(v_clave) < 8 then
-    raise exception 'Cambia ESCRIBE_AQUI_TU_CLAVE por tu contraseña (mínimo 8 caracteres) y vuelve a ejecutar. No se aplicó ningún cambio.';
+  -- (no cambies esta línea; tu clave va solo en la línea de arriba)
+  if v_clave = 'ESCRIBE_AQUI' || '_TU_CLAVE' or char_length(v_clave) < 8 then
+    raise exception 'Escribe tu contraseña en la línea v_clave (mínimo 8 caracteres) y vuelve a ejecutar. No se aplicó ningún cambio.';
   end if;
   insert into privado.config_admin (id, clave_hash)
   values (1, extensions.crypt(v_clave, extensions.gen_salt('bf')))
